@@ -683,7 +683,7 @@ export default function ResponsesPage() {
                         {requiresApproval && (
                         <td className="px-6 py-4 select-none">
                           <span className={cn(
-                            "px-2.5 py-0.5 rounded-full text-[9px] font-black uppercase border flex items-center gap-1 w-fit",
+                            "px-2.5 py-0.5 rounded-full text-[10.5px] font-black uppercase border flex items-center gap-1 w-fit",
                             sub.status === "Submitted" && "bg-blue-500/10 text-blue-500 border-blue-500/20",
                             sub.status === "Under Review" && "bg-amber-500/10 text-amber-500 border-amber-500/20",
                             sub.status === "Approved" && "bg-emerald-500/10 text-emerald-500 border-emerald-500/20",
@@ -734,7 +734,7 @@ export default function ResponsesPage() {
               {/* Header drawer */}
               <div className="flex shrink-0 justify-between items-center border-b border-border/40 px-6 py-4 select-none">
                 <div>
-                  <span className="text-[9px] font-black uppercase text-slate-400 tracking-wider font-mono">Submission Details</span>
+                  <span className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider font-mono">Submission Details</span>
                   <h3 className="text-sm font-black text-slate-800 dark:text-zinc-100">{selectedSubmission.customId}</h3>
                 </div>
                 <button
@@ -810,7 +810,7 @@ export default function ResponsesPage() {
 
                 {/* Status Dropdowns selector */}
                 <div className="space-y-1">
-                  <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Timeline State</label>
+                  <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Timeline State</label>
                   <select
                     value={newStatus}
                     onChange={(e) => setNewStatus(e.target.value)}
@@ -825,7 +825,7 @@ export default function ResponsesPage() {
 
                 {/* Optional Status Comment */}
                 <div className="space-y-1">
-                  <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Status Feedback Note</label>
+                  <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Status Feedback Note</label>
                   <textarea
                     value={statusComment}
                     onChange={(e) => setStatusComment(e.target.value)}

@@ -30,7 +30,7 @@
 }
 
 :root {
-  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Instrument Sans", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --radius: 0.875rem;
   
@@ -42,16 +42,16 @@
   --popover-foreground: oklch(0.25 0.02 200);
   
   /* Primary Accent: Teal/Emerald theme for Form builder by default */
-  --primary: oklch(0.60 0.16 170); 
-  --primary-foreground: oklch(0.98 0.01 170);
+  --primary: #0a0a0a; 
+  --primary-foreground: #ffffff;
   --secondary: oklch(0.96 0.01 170);
   --secondary-foreground: oklch(0.35 0.10 170);
   
   --muted: oklch(0.96 0.01 170);
   --muted-foreground: oklch(0.55 0.02 170);
-  --border: oklch(0.92 0.01 170);
-  --input: oklch(0.92 0.01 170);
-  --ring: oklch(0.60 0.16 170);
+  --border: #e4e4e7;
+  --input: #e4e4e7;
+  --ring: #0a0a0a;
   --destructive: oklch(0.6 0.18 25);
 
   /* Custom UI Signature Tokens */
@@ -89,23 +89,23 @@
 }
 
 .dark {
-  --background: oklch(0.12 0.02 200);
+  --background: #000000;
   --foreground: oklch(0.98 0.01 200);
   --card: oklch(0.15 0.03 200);
   --card-foreground: oklch(0.98 0.01 200);
   --popover: oklch(0.15 0.03 200);
   --popover-foreground: oklch(0.98 0.01 200);
   
-  --primary: oklch(0.70 0.16 170);
-  --primary-foreground: oklch(0.12 0.02 200);
+  --primary: #fafafa;
+  --primary-foreground: #0a0a0a;
   --secondary: oklch(0.18 0.02 200);
   --secondary-foreground: oklch(0.98 0.01 200);
   --muted: oklch(0.18 0.02 200);
   --muted-foreground: oklch(0.65 0.015 200);
   
-  --border: oklch(0.25 0.03 200);
-  --input: oklch(0.25 0.03 200);
-  --ring: oklch(0.70 0.16 170);
+  --border: #27272a;
+  --input: #27272a;
+  --ring: #fafafa;
   --glass-bg: rgba(15, 23, 42, 0.7);
   --glass-border: rgba(255, 255, 255, 0.1);
   --card-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.3);
@@ -625,3 +625,111 @@
   box-shadow: none !important;
 }
 
+
+
+/* ------------------------------------------------------------------ */
+/* Rasim Labs design system (same as Tasks), scoped to the landing    */
+/* page (.rl). Black, white and greys only. Instrument Sans + JetBrains */
+/* Mono. App screens keep their own tokens.                           */
+/* ------------------------------------------------------------------ */
+.rl {
+  --rl-bg: #ffffff;
+  --rl-fg: #0a0a0a;
+  --rl-card: #ffffff;
+  --rl-primary: #0a0a0a;
+  --rl-primary-fg: #ffffff;
+  --rl-muted: #f4f4f5;
+  --rl-muted-fg: #44444d;
+  --rl-silver: #d4d4d8;
+  --rl-border: #e4e4e7;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 450;
+  font-feature-settings: "ss01";
+  background: var(--rl-bg);
+  color: var(--rl-fg);
+}
+
+.dark .rl {
+  --rl-bg: #000000;
+  --rl-fg: #fafafa;
+  --rl-card: #09090b;
+  --rl-primary: #fafafa;
+  --rl-primary-fg: #0a0a0a;
+  --rl-muted: #18181b;
+  --rl-muted-fg: #b4b4bd;
+  --rl-silver: #3f3f46;
+  --rl-border: #27272a;
+}
+
+@theme inline {
+  --color-rl-bg: var(--rl-bg);
+  --color-rl-fg: var(--rl-fg);
+  --color-rl-card: var(--rl-card);
+  --color-rl-primary: var(--rl-primary);
+  --color-rl-primary-fg: var(--rl-primary-fg);
+  --color-rl-muted: var(--rl-muted);
+  --color-rl-muted-fg: var(--rl-muted-fg);
+  --color-rl-silver: var(--rl-silver);
+  --color-rl-border: var(--rl-border);
+}
+
+.rl h1,
+.rl h2,
+.rl h3,
+.rl h4 {
+  text-wrap: balance;
+}
+
+.rl-hero-mesh {
+  background:
+    radial-gradient(60% 55% at 50% 0%, rgb(0 0 0 / 0.1), transparent 75%),
+    linear-gradient(180deg, #f1f1f3 0%, #ffffff 75%);
+}
+
+.dark .rl-hero-mesh {
+  background: radial-gradient(50% 45% at 50% 0%, rgb(255 255 255 / 0.08), transparent 70%);
+}
+
+.rl-bg-grid {
+  background-image:
+    linear-gradient(to right, var(--rl-border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--rl-border) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 30%, transparent 75%);
+}
+
+.rl-bg-grid-dark {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.08) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 30%, transparent 75%);
+}
+
+.rl-text-gradient {
+  background-image: linear-gradient(180deg, #0a0a0a 0%, #52525b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dark .rl-text-gradient {
+  background-image: linear-gradient(180deg, #ffffff 0%, #71717a 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rl * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Crisper text rendering. Smoothing helps on macOS; kerning and legibility apply everywhere. */
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+}

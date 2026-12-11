@@ -6,7 +6,7 @@ import { MsmeBadge } from "@/components/shared/msme-badge";
 
 export const metadata = buildSiteMetadata({
   title: "Privacy Policy",
-  description: "Privacy Policy for ANSH Forms — how we collect, use, and protect your form and submission data.",
+  description: "Privacy Policy for Forms — how we collect, use, and protect your form and submission data.",
   path: "/privacy",
 });
 
@@ -30,7 +30,7 @@ export default function PrivacyPage() {
           className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider text-zinc-400 hover:text-white transition-colors duration-200 mb-10 group w-fit"
         >
           <ArrowLeft className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-1" />
-          <span>Back to ANSH Forms</span>
+          <span>Back to Forms</span>
         </Link>
 
         {/* Header Block */}
@@ -48,8 +48,8 @@ export default function PrivacyPage() {
             </p>
           </div>
           <div className="flex items-center gap-2 px-4 py-2 rounded-2xl bg-white/[0.02] border border-white/5 w-fit">
-            <Image src="/logoAnshapps.png" alt="ANSH Logo" width={20} height={20} className="h-5 w-5 object-contain" />
-            <span className="text-xs font-black uppercase tracking-wider text-zinc-300">ANSH Forms</span>
+            <Image src="/rasim-labs-logo.svg" alt="Rasim Labs Logo" width={20} height={20} className="h-5 w-5 object-contain" />
+            <span className="text-xs font-black uppercase tracking-wider text-zinc-300">Forms</span>
           </div>
         </div>
 
@@ -64,7 +64,7 @@ export default function PrivacyPage() {
             </h2>
             <div className="text-zinc-300 text-sm leading-relaxed pl-4 space-y-3 font-medium">
               <p>
-                At ANSH Forms, we respect your privacy and are committed to protecting the digital assets, form schemas, and personal data you trust us with. This Privacy Policy explains how we collect, process, store, and safeguard your data when you access or use our digital form builder, response canvas, and the broader ANSH Apps ecosystem.
+                At Forms, we respect your privacy and are committed to protecting the digital assets, form schemas, and personal data you trust us with. This Privacy Policy explains how we collect, process, store, and safeguard your data when you access or use our digital form builder, response canvas, and the broader Rasim Labs product family.
               </p>
               <p>
                 By using our services, you consent to the data collection and usage practices described in this policy. If you do not agree with any terms outlined here, please refrain from submitting information to our platform.
@@ -131,7 +131,7 @@ export default function PrivacyPage() {
             </h2>
             <div className="text-zinc-300 text-sm leading-relaxed pl-4 space-y-3 font-medium">
               <p>
-                Our processing of your data is grounded in contractual necessity (delivering form builder access), legal obligations (tax compliance and security mandates), and our legitimate interests in offering a stable, functional system. When you configure forms to gather custom respondent data, you act as the Data Controller, and ANSH Forms acts as the Data Processor.
+                Our processing of your data is grounded in contractual necessity (delivering form builder access), legal obligations (tax compliance and security mandates), and our legitimate interests in offering a stable, functional system. When you configure forms to gather custom respondent data, you act as the Data Controller, and Forms acts as the Data Processor.
               </p>
             </div>
           </section>
@@ -232,7 +232,7 @@ export default function PrivacyPage() {
                 <Link href="/terms" className="text-emerald-400 hover:underline font-bold">
                   Terms &amp; Conditions
                 </Link>
-                . For clarity, ANSH Forms enforces a no-refund policy. We do not offer partial refunds or account credit adjustments for early cancellation, workspace size reduction, or general non-use of active paid plans.
+                . For clarity, Forms enforces a no-refund policy. We do not offer partial refunds or account credit adjustments for early cancellation, workspace size reduction, or general non-use of active paid plans.
               </p>
             </div>
           </section>
@@ -245,7 +245,7 @@ export default function PrivacyPage() {
             </h2>
             <div className="text-zinc-300 text-sm leading-relaxed pl-4 space-y-3 font-medium">
               <p>
-                We may periodically update this Privacy Policy to reflect changing product behaviors, features, or compliance frameworks. Any updates will be posted here with an updated revision date. Your continued use of ANSH Forms after updates are posted constitutes acceptance of those revisions.
+                We may periodically update this Privacy Policy to reflect changing product behaviors, features, or compliance frameworks. Any updates will be posted here with an updated revision date. Your continued use of Forms after updates are posted constitutes acceptance of those revisions.
               </p>
             </div>
           </section>
@@ -256,7 +256,7 @@ export default function PrivacyPage() {
         <div className="mt-12 flex flex-col items-center gap-4 select-none">
           <MsmeBadge />
           <p className="text-center text-[10px] text-zinc-600">
-            &copy; 2026 ANSH Forms. Hosted securely within the ANSH Apps Ecosystem.
+            &copy; 2026 Forms. An initiative by Rasim Labs.
           </p>
         </div>
 

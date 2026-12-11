@@ -1,9 +1,9 @@
-export const WHAT_FORMS_DOES = "ANSH Forms is a high-performance forms and feedback operations platform designed for MSME teams. It combines a drag-and-build visual canvas, fine-tuned branding controls, AI-assisted form and schema generation, and real-time response analytics. Quickly publish customized form experiences, generate unique QR codes, and track submission funnels in a premium unified workspace.";
+export const WHAT_FORMS_DOES = "Forms is a high-performance forms and feedback operations platform designed for MSME teams. It combines a drag-and-build visual canvas, fine-tuned branding controls, AI-assisted form and schema generation, and real-time response analytics. Quickly publish customized form experiences, generate unique QR codes, and track submission funnels in a premium unified workspace.";
 
 export const LANDING_FAQS = [
   {
-    question: "How does ANSH Forms benefit teams compared to other form builder apps?",
-    answer: "ANSH Forms consolidates visual form building, brand styling customization, and real-time response analytics under one unified workspace. This eliminates the need to pay for multiple separate tool subscriptions."
+    question: "How does Forms benefit teams compared to other form builder apps?",
+    answer: "Forms consolidates visual form building, brand styling customization, and real-time response analytics under one unified workspace. This eliminates the need to pay for multiple separate tool subscriptions."
   },
   {
     question: "Can I customize the branding and theme background styles?",
@@ -11,7 +11,7 @@ export const LANDING_FAQS = [
   },
   {
     question: "How do file uploads work for form respondents?",
-    answer: "Respondents can securely upload files (like PDFs, images, and documents) directly within your forms. These files are securely hosted and managed within your ANSH Forms file manager panel."
+    answer: "Respondents can securely upload files (like PDFs, images, and documents) directly within your forms. These files are securely hosted and managed within your Forms file manager panel."
   },
   {
     question: "How is the collected response data secured and exported?",

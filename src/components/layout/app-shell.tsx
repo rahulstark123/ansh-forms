@@ -187,15 +187,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <div className="flex min-h-0 min-w-0 flex-1 flex-col overflow-hidden">
         {/* Pro Trial Notification Banner */}
         {showTrialBanner && (
-          <div className="bg-sky-600 dark:bg-sky-750 text-white px-6 py-2 flex items-center justify-between text-xs font-bold shrink-0 z-40 select-none animate-fadeInDown shadow-sm">
+          <div className="bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 px-6 py-2 flex items-center justify-between text-xs font-bold shrink-0 z-40 select-none animate-fadeInDown shadow-sm">
             <div className="flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-emerald-400 animate-ping shrink-0" />
+              <span className="h-2 w-2 rounded-full bg-white dark:bg-zinc-900 animate-ping shrink-0" />
               <span>Free Trial Active — all features unlocked - {daysLeft} {daysLeft === 1 ? "day" : "days"} left</span>
             </div>
             <div className="flex items-center gap-4">
               <button
                 onClick={() => router.push("/settings?tab=billing")}
-                className="underline text-[10px] uppercase tracking-widest font-black text-sky-100 hover:text-white transition-colors cursor-pointer"
+                className="underline text-[10px] uppercase tracking-widest font-black text-zinc-400 hover:text-white dark:text-zinc-600 dark:hover:text-zinc-900 transition-colors cursor-pointer"
               >
                 View Plans
               </button>

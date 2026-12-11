@@ -121,7 +121,7 @@ export async function buildReceiptPdf(input: ReceiptPdfInput): Promise<Buffer> {
     color: rgb(1, 1, 1),
   });
 
-  page.drawText("ANSH Forms", {
+  page.drawText("Forms", {
     x: textX,
     y: 841.89 - 54,
     size: 10,

@@ -361,9 +361,9 @@ export default function AdminPanelPage() {
       <div className="min-h-screen flex items-center justify-center p-6">
         <div className="w-full max-w-md rounded-2xl border border-white/10 bg-zinc-900/80 p-8 shadow-2xl">
           <div className="flex flex-col items-center text-center mb-8">
-            <Image src="/logoAnshapps.png" alt="ANSH Apps" width={48} height={48} className="h-12 w-12 object-contain mb-4" />
+            <Image src="/rasim-labs-logo.svg" alt="Rasim Labs" width={48} height={48} className="h-12 w-12 object-contain mb-4 invert" />
             <h1 className="text-xl font-black tracking-tight">Admin Panel</h1>
-            <p className="text-xs text-zinc-400 font-semibold mt-1">ANSH Forms support desk</p>
+            <p className="text-xs text-zinc-400 font-semibold mt-1">Forms support desk</p>
           </div>
 
           <form onSubmit={handleLogin} className="space-y-4">
@@ -440,10 +440,10 @@ export default function AdminPanelPage() {
       <aside className="w-56 shrink-0 border-r border-white/10 bg-zinc-900/60 flex flex-col">
         <div className="p-5 border-b border-white/10">
           <div className="flex items-center gap-2.5">
-            <Image src="/logoAnshapps.png" alt="Logo" width={28} height={28} className="h-7 w-7 object-contain" />
+            <Image src="/rasim-labs-logo.svg" alt="Rasim Labs Logo" width={28} height={28} className="h-7 w-7 object-contain invert" />
             <div>
-              <p className="text-xs font-black tracking-tight">ANSH Admin</p>
-              <p className="text-[9px] text-zinc-500 font-bold uppercase tracking-wider">Support Desk</p>
+              <p className="text-xs font-black tracking-tight">Forms Admin</p>
+              <p className="text-[10.5px] text-zinc-500 font-bold uppercase tracking-wider">Support Desk</p>
             </div>
           </div>
         </div>
@@ -514,7 +514,7 @@ export default function AdminPanelPage() {
                         key={f}
                         onClick={() => setStatusFilter(f)}
                         className={cn(
-                          "px-2 py-1 rounded-lg text-[9px] font-black uppercase tracking-wider border transition-colors",
+                          "px-2 py-1 rounded-lg text-[10.5px] font-black uppercase tracking-wider border transition-colors",
                           statusFilter === f
                             ? "bg-violet-500/15 text-violet-300 border-violet-500/30"
                             : "border-white/10 text-zinc-500 hover:text-zinc-300"
@@ -545,13 +545,13 @@ export default function AdminPanelPage() {
                       >
                         <div className="flex items-start justify-between gap-2 mb-1">
                           <span className="text-[10px] font-mono font-bold text-violet-400">{ticket.ticketId}</span>
-                          <span className={cn("text-[8px] font-black uppercase px-1.5 py-0.5 rounded border", statusColor(ticket.status))}>
+                          <span className={cn("text-[10px] font-black uppercase px-1.5 py-0.5 rounded border", statusColor(ticket.status))}>
                             {ticket.status}
                           </span>
                         </div>
                         <p className="text-xs font-bold text-zinc-100 line-clamp-1">{ticket.subject}</p>
                         <p className="text-[10px] text-zinc-500 mt-0.5 truncate">{ticket.name} · {ticket.email}</p>
-                        <div className="flex items-center gap-2 mt-2 text-[9px] text-zinc-600 font-semibold">
+                        <div className="flex items-center gap-2 mt-2 text-[10.5px] text-zinc-600 font-semibold">
                           <MessageSquare className="h-3 w-3" />
                           <span>{ticket._count?.replies ?? 0} replies</span>
                           <span>·</span>
@@ -580,8 +580,8 @@ export default function AdminPanelPage() {
                         <div>
                           <div className="flex items-center gap-2 mb-1">
                             <span className="text-xs font-mono font-bold text-violet-400">{selectedTicket.ticketId}</span>
-                            <span className="text-[9px] font-bold text-zinc-500 uppercase">{selectedTicket.category}</span>
-                            <span className="text-[9px] font-bold text-zinc-500">· {selectedTicket.priority} priority</span>
+                            <span className="text-[10.5px] font-bold text-zinc-500 uppercase">{selectedTicket.category}</span>
+                            <span className="text-[10.5px] font-bold text-zinc-500">· {selectedTicket.priority} priority</span>
                           </div>
                           <h2 className="text-lg font-black text-white">{selectedTicket.subject}</h2>
                           <p className="text-xs text-zinc-400 mt-1">{selectedTicket.name} &lt;{selectedTicket.email}&gt;</p>
@@ -625,7 +625,7 @@ export default function AdminPanelPage() {
                               <span className="text-[10px] font-black text-zinc-300">
                                 {reply.authorName || reply.authorEmail}
                               </span>
-                              <span className="text-[9px] text-zinc-500">{formatWhen(reply.createdAt)}</span>
+                              <span className="text-[10.5px] text-zinc-500">{formatWhen(reply.createdAt)}</span>
                             </div>
                             <p className="text-sm text-zinc-200 whitespace-pre-wrap break-words [overflow-wrap:anywhere]">{reply.message}</p>
                           </div>
@@ -757,7 +757,7 @@ export default function AdminPanelPage() {
                       },
                     ].map((card) => (
                       <div key={card.label} className="rounded-xl border border-white/10 bg-zinc-900/50 p-4">
-                        <p className="text-[9px] font-black uppercase tracking-wider text-zinc-500">{card.label}</p>
+                        <p className="text-[10.5px] font-black uppercase tracking-wider text-zinc-500">{card.label}</p>
                         <p className="text-2xl font-black text-white mt-1">{card.value}</p>
                         <p className="text-[10px] text-zinc-500 font-semibold mt-1">{card.sub}</p>
                       </div>
@@ -771,7 +771,7 @@ export default function AdminPanelPage() {
                       <thead>
                         <tr className="border-b border-white/10 bg-zinc-900/80">
                           {["Workspace", "Plan", "Status", "Seats", "Amount", "Cycle", "Starts", "Expires", "Txns"].map((col) => (
-                            <th key={col} className="px-4 py-3 text-[9px] font-black uppercase tracking-wider text-zinc-500">
+                            <th key={col} className="px-4 py-3 text-[10.5px] font-black uppercase tracking-wider text-zinc-500">
                               {col}
                             </th>
                           ))}
@@ -790,7 +790,7 @@ export default function AdminPanelPage() {
                               <td className="px-4 py-3 text-xs font-bold text-zinc-200">{sub.workspace}</td>
                               <td className="px-4 py-3 text-xs font-semibold text-zinc-400">{sub.plan}</td>
                               <td className="px-4 py-3">
-                                <span className={cn("text-[8px] font-black uppercase px-1.5 py-0.5 rounded border", subStatusColor(sub.status))}>
+                                <span className={cn("text-[10px] font-black uppercase px-1.5 py-0.5 rounded border", subStatusColor(sub.status))}>
                                   {sub.status}
                                 </span>
                               </td>
@@ -817,7 +817,7 @@ export default function AdminPanelPage() {
                     <thead>
                       <tr className="border-b border-white/10 bg-zinc-900/80">
                         {["Payment ID", "Plan", "Amount", "Method", "Status", "Date"].map((col) => (
-                          <th key={col} className="px-4 py-3 text-[9px] font-black uppercase tracking-wider text-zinc-500">
+                          <th key={col} className="px-4 py-3 text-[10.5px] font-black uppercase tracking-wider text-zinc-500">
                             {col}
                           </th>
                         ))}

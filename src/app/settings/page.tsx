@@ -45,7 +45,7 @@ const BLOOD_GROUPS = ["", "A+", "A-", "B+", "B-", "O+", "O-", "AB+", "AB-"];
 function InfoRow({ label, value }: { label: string; value: string }) {
   return (
     <div className="flex flex-col gap-0.5">
-      <span className="text-[8px] font-black uppercase text-slate-400 tracking-wider">{label}</span>
+      <span className="text-[10px] font-black uppercase text-slate-400 tracking-wider">{label}</span>
       <span className="text-xs font-semibold text-slate-700 dark:text-zinc-300">
         {value || <span className="text-slate-300 dark:text-zinc-600 italic">—</span>}
       </span>
@@ -385,7 +385,7 @@ export default function SettingsPage() {
     opts?: { type?: string; required?: boolean }
   ) => (
     <div>
-      <label className="text-[8px] font-black uppercase text-slate-400 tracking-wider block mb-1">{label}</label>
+      <label className="text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-1">{label}</label>
       <input
         type={opts?.type || "text"}
         value={value || ""}
@@ -422,7 +422,7 @@ export default function SettingsPage() {
                     <h2 className="text-xs font-black uppercase tracking-widest text-slate-800 dark:text-zinc-100">
                       Edit Profile
                     </h2>
-                    <p className="text-[9px] text-slate-400 font-semibold">Changes are saved to the database</p>
+                    <p className="text-[10.5px] text-slate-400 font-semibold">Changes are saved to the database</p>
                   </div>
                 </div>
                 <button
@@ -446,7 +446,7 @@ export default function SettingsPage() {
                       {field("Full Name", draft.name, (v) => setDraft({ ...draft, name: v }), { required: true })}
                       {field("Date of Birth", draft.dob, (v) => setDraft({ ...draft, dob: v }), { type: "date" })}
                       <div>
-                        <label className="text-[8px] font-black uppercase text-slate-400 tracking-wider block mb-1">Blood Group</label>
+                        <label className="text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-1">Blood Group</label>
                         <div className="relative">
                           <select
                             value={draft.bloodGroup}
@@ -471,7 +471,7 @@ export default function SettingsPage() {
                     </span>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <div>
-                        <label className="text-[8px] font-black uppercase text-slate-400 tracking-wider block mb-1">
+                        <label className="text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-1">
                           Phone Number
                         </label>
                         <div className="w-full flex items-center pl-3 pr-4 py-2 rounded-xl border border-border bg-card focus-within:border-primary/50 text-xs font-semibold outline-none transition-all focus-within:bg-card">
@@ -489,7 +489,7 @@ export default function SettingsPage() {
                         </div>
                       </div>
                       <div>
-                        <label className="text-[8px] font-black uppercase text-slate-400 tracking-wider block mb-1">Email</label>
+                        <label className="text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-1">Email</label>
                         <div className="premium-input text-xs opacity-60 cursor-not-allowed bg-slate-50 dark:bg-slate-900/40 text-slate-500">
                           {user?.email}
                         </div>
@@ -505,7 +505,7 @@ export default function SettingsPage() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       {field("Contact Name", draft.emergencyName, (v) => setDraft({ ...draft, emergencyName: v }))}
                       <div>
-                        <label className="text-[8px] font-black uppercase text-slate-400 tracking-wider block mb-1">
+                        <label className="text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-1">
                           Contact Phone
                         </label>
                         <div className="w-full flex items-center pl-3 pr-4 py-2 rounded-xl border border-border bg-card focus-within:border-primary/50 text-xs font-semibold outline-none transition-all focus-within:bg-card">
@@ -532,7 +532,7 @@ export default function SettingsPage() {
                         Office Location Address
                       </span>
                       {fetchingPincode && (
-                        <span className="flex items-center gap-1 text-[9px] text-slate-450 dark:text-slate-400 font-bold">
+                        <span className="flex items-center gap-1 text-[10.5px] text-slate-450 dark:text-slate-400 font-bold">
                           <Loader2 className="h-3 w-3 animate-spin text-primary" />
                           <span>Verifying pincode...</span>
                         </span>
@@ -543,7 +543,7 @@ export default function SettingsPage() {
                         {field("Office Location Address", draft.officeLocation, (v) => setDraft({ ...draft, officeLocation: v }))}
                       </div>
                       <div>
-                        <label className="text-[8px] font-black uppercase text-slate-400 tracking-wider block mb-1">Pincode</label>
+                        <label className="text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-1">Pincode</label>
                         <input
                           type="text"
                           maxLength={6}
@@ -623,26 +623,26 @@ export default function SettingsPage() {
             </div>
             <h2 className="text-lg font-black text-slate-800 dark:text-zinc-150 leading-tight">{profile.name || user?.name}</h2>
             <div className="mt-2">
-              <span className="px-2.5 py-0.5 rounded-lg text-[9px] font-black uppercase tracking-wider bg-sky-100/50 text-sky-600 border border-sky-200/50 dark:bg-sky-955/20 dark:text-sky-400 dark:border-sky-850/40">
+              <span className="px-2.5 py-0.5 rounded-lg text-[10.5px] font-black uppercase tracking-wider bg-sky-100/50 text-sky-600 border border-sky-200/50 dark:bg-sky-955/20 dark:text-sky-400 dark:border-sky-850/40">
                 ADMIN
               </span>
             </div>
 
             <div className="w-full mt-8 pt-6 border-t border-border/50 space-y-4 text-xs">
               <div className="flex justify-between items-center">
-                <span className="text-slate-400 font-bold uppercase text-[9px] tracking-wider">Office Location</span>
+                <span className="text-slate-400 font-bold uppercase text-[10.5px] tracking-wider">Office Location</span>
                 <span className="font-extrabold text-slate-700 dark:text-zinc-300 truncate max-w-[120px]" title={profile.officeLocation}>{profile.officeLocation || "—"}</span>
               </div>
               <div className="flex justify-between items-center">
-                <span className="text-slate-400 font-bold uppercase text-[9px] tracking-wider">City</span>
+                <span className="text-slate-400 font-bold uppercase text-[10.5px] tracking-wider">City</span>
                 <span className="font-extrabold text-slate-700 dark:text-zinc-300">{profile.city || "—"}</span>
               </div>
               <div className="flex justify-between items-center">
-                <span className="text-slate-400 font-bold uppercase text-[9px] tracking-wider">Pincode</span>
+                <span className="text-slate-400 font-bold uppercase text-[10.5px] tracking-wider">Pincode</span>
                 <span className="font-extrabold text-slate-700 dark:text-zinc-300">{profile.pincode || "—"}</span>
               </div>
               <div className="flex justify-between items-center">
-                <span className="text-slate-400 font-bold uppercase text-[9px] tracking-wider">Blood Group</span>
+                <span className="text-slate-400 font-bold uppercase text-[10.5px] tracking-wider">Blood Group</span>
                 <span className="font-extrabold text-slate-750 dark:text-zinc-300 uppercase">{profile.bloodGroup || "—"}</span>
               </div>
             </div>
@@ -736,7 +736,7 @@ export default function SettingsPage() {
           <form onSubmit={handleSaveCompany} className="space-y-5">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
-                <label className="text-[9px] font-black uppercase text-slate-400 block mb-1">Company Name</label>
+                <label className="text-[10.5px] font-black uppercase text-slate-400 block mb-1">Company Name</label>
                 <input type="text" value={companyName} onChange={(e) => setCompanyName(e.target.value)} placeholder="Your company or workspace name" className="premium-input text-xs font-bold" required />
                 {companySlug && (
                   <p className="text-[10px] text-slate-400 font-mono mt-1.5">
@@ -745,19 +745,19 @@ export default function SettingsPage() {
                 )}
               </div>
               <div>
-                <label className="text-[9px] font-black uppercase text-slate-400 block mb-1">Corporate Tax ID</label>
+                <label className="text-[10.5px] font-black uppercase text-slate-400 block mb-1">Corporate Tax ID</label>
                 <input type="text" value={taxId} onChange={(e) => setTaxId(e.target.value)} placeholder="e.g. TAX-00000-IN" className="premium-input text-xs font-bold" />
               </div>
             </div>
              <div>
-              <label className="text-[9px] font-black uppercase text-slate-400 block mb-1">Corporate Email Address</label>
+              <label className="text-[10.5px] font-black uppercase text-slate-400 block mb-1">Corporate Email Address</label>
               <input type="email" value={corporateEmail} onChange={(e) => setCorporateEmail(e.target.value)} placeholder="admin@yourcompany.com" className="premium-input text-xs font-bold" required />
             </div>
             
             {/* HQ Pincode, City, State, Country address block */}
             <div className="grid grid-cols-1 sm:grid-cols-4 gap-4">
               <div>
-                <label className="text-[9px] font-black uppercase text-slate-400 block mb-1">HQ Pincode</label>
+                <label className="text-[10.5px] font-black uppercase text-slate-400 block mb-1">HQ Pincode</label>
                 <div className="relative">
                   <input
                     type="text"
@@ -772,27 +772,27 @@ export default function SettingsPage() {
                 </div>
               </div>
               <div>
-                <label className="text-[9px] font-black uppercase text-slate-400 block mb-1">HQ City / District</label>
+                <label className="text-[10.5px] font-black uppercase text-slate-400 block mb-1">HQ City / District</label>
                 <input type="text" value={city} onChange={(e) => setCity(e.target.value)} placeholder="e.g. Muzaffarpur" className="premium-input text-xs font-bold" />
               </div>
               <div>
-                <label className="text-[9px] font-black uppercase text-slate-400 block mb-1">HQ State</label>
+                <label className="text-[10.5px] font-black uppercase text-slate-400 block mb-1">HQ State</label>
                 <input type="text" value={state} onChange={(e) => setState(e.target.value)} placeholder="e.g. Bihar" className="premium-input text-xs font-bold" />
               </div>
               <div>
-                <label className="text-[9px] font-black uppercase text-slate-400 block mb-1">HQ Country</label>
+                <label className="text-[10.5px] font-black uppercase text-slate-400 block mb-1">HQ Country</label>
                 <input type="text" value={country} onChange={(e) => setCountry(e.target.value)} placeholder="e.g. India" className="premium-input text-xs font-bold" />
               </div>
             </div>
 
             <div>
-              <label className="text-[9px] font-black uppercase text-slate-400 block mb-1">Physical HQ Address</label>
+              <label className="text-[10.5px] font-black uppercase text-slate-400 block mb-1">Physical HQ Address</label>
               <input type="text" value={address} onChange={(e) => setAddress(e.target.value)} placeholder="Street, city, country" className="premium-input text-xs font-bold" required />
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
               <div>
-                <label className="text-[9px] font-black uppercase text-slate-400 block mb-1">HQ Local Timezone</label>
+                <label className="text-[10.5px] font-black uppercase text-slate-400 block mb-1">HQ Local Timezone</label>
                 <select value={timezone} onChange={(e) => setTimezone(e.target.value)} className="premium-input text-xs font-bold bg-card">
                   {timezones.map((tz) => (
                     <option key={tz} value={tz}>{tz}</option>
@@ -800,7 +800,7 @@ export default function SettingsPage() {
                 </select>
               </div>
               <div>
-                <label className="text-[9px] font-black uppercase text-slate-400 block mb-1">Default System Language</label>
+                <label className="text-[10.5px] font-black uppercase text-slate-400 block mb-1">Default System Language</label>
                 <select value={language} onChange={(e) => setLanguage(e.target.value)} className="premium-input text-xs font-bold bg-card">
                   {[
                     "English (US)", "English (UK)", "Hindi (IN)", "Spanish (ES)", "French (FR)",

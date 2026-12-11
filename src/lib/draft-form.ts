@@ -109,7 +109,7 @@ export function buildDraftForm(input: DraftFormInput): DraftFormState {
       headerTitle: title,
       headerSubtitle: description || "Complete the form below.",
       footerEnabled: true,
-      footerText: "Powered by ANSH Forms",
+      footerText: "Powered by Forms",
       canvasBackground: "gradient",
       ...settings,
     },

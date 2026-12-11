@@ -26,20 +26,20 @@ const CAROUSEL_SLIDES = [
     badge: "AI Engine",
     renderMockup: () => (
       <div className="border border-white/[0.04] bg-white/[0.02] p-5 rounded-2xl space-y-3.5 select-none animate-fadeIn duration-500 backdrop-blur-md">
-        <div className="flex justify-between items-center text-[10px] font-black text-emerald-400 uppercase tracking-widest">
+        <div className="flex justify-between items-center text-[10px] font-black text-zinc-400 uppercase tracking-widest">
           <span>AI Form Prompt</span>
-          <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+          <span className="h-2 w-2 rounded-full bg-zinc-600 animate-pulse" />
         </div>
         <div className="text-xs bg-zinc-900/60 p-2.5 rounded-xl border border-white/[0.05] text-zinc-300 font-mono italic">
           "Create a school admission form"
         </div>
         <div className="space-y-2">
           <div className="flex items-center gap-2 text-[11px] text-zinc-400 bg-white/[0.02] px-3 py-1.5 rounded-lg border border-white/[0.03]">
-            <span className="h-4 w-4 rounded-full bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-[9px]">1</span>
+            <span className="h-4 w-4 rounded-full bg-zinc-600/20 border border-zinc-600/30 flex items-center justify-center text-zinc-400 font-bold text-[10.5px]">1</span>
             <span>Parent Contact Details</span>
           </div>
           <div className="flex items-center gap-2 text-[11px] text-zinc-400 bg-white/[0.02] px-3 py-1.5 rounded-lg border border-white/[0.03]">
-            <span className="h-4 w-4 rounded-full bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-[9px]">2</span>
+            <span className="h-4 w-4 rounded-full bg-zinc-600/20 border border-zinc-600/30 flex items-center justify-center text-zinc-400 font-bold text-[10.5px]">2</span>
             <span>Student DOB & Previous Grade</span>
           </div>
         </div>
@@ -47,23 +47,23 @@ const CAROUSEL_SLIDES = [
     )
   },
   {
-    title: "Landing Pages USP",
-    tagline: "Forms Into Websites",
-    description: "Every form automatically spawns an optimized landing page with hero header, FAQs list, and footer contact cards.",
+    title: "AI Form Builder",
+    tagline: "Smart Form Generation",
+    description: "Describe your requirements in plain text and generate tailored form schemas with custom fields, validations, and styling instantly.",
     icon: Compass,
-    badge: "CMS Publishing",
+    badge: "AI Generation",
     renderMockup: () => (
       <div className="border border-white/[0.04] bg-white/[0.02] p-5 rounded-2xl space-y-3.5 select-none animate-fadeIn duration-500 backdrop-blur-md">
-        <div className="flex justify-between items-center text-[10px] font-black text-sky-400 uppercase tracking-widest">
+        <div className="flex justify-between items-center text-[10px] font-black text-zinc-500 uppercase tracking-widest">
           <span>Live URL Preview</span>
-          <span className="text-[9px] bg-sky-500/10 text-sky-400 px-1.5 py-0.5 rounded border border-sky-500/15">Active Website</span>
+          <span className="text-[10.5px] bg-zinc-600/10 text-zinc-500 px-1.5 py-0.5 rounded border border-zinc-600/15">Active Website</span>
         </div>
         <div className="space-y-1">
           <div className="text-xs font-black text-zinc-100">Admission Open 2026 🎒</div>
-          <div className="text-[9px] text-zinc-500">Apply online for early childhood programs</div>
+          <div className="text-[10.5px] text-zinc-500">Apply online for early childhood programs</div>
         </div>
-        <div className="h-[2px] bg-gradient-to-r from-sky-500 to-transparent w-full" />
-        <div className="flex gap-2 text-[9px]">
+        <div className="h-[2px] bg-gradient-to-r from-zinc-600 to-transparent w-full" />
+        <div className="flex gap-2 text-[10.5px]">
           <span className="px-2 py-0.5 rounded bg-zinc-800 text-zinc-400 border border-white/[0.05]">Hero Header</span>
           <span className="px-2 py-0.5 rounded bg-zinc-800 text-zinc-400 border border-white/[0.05]">FAQs Section</span>
           <span className="px-2 py-0.5 rounded bg-zinc-800 text-zinc-400 border border-white/[0.05]">Form Card</span>
@@ -79,7 +79,7 @@ const CAROUSEL_SLIDES = [
     badge: "Data Console",
     renderMockup: () => (
       <div className="border border-white/[0.04] bg-white/[0.02] p-5 rounded-2xl space-y-3 select-none animate-fadeIn duration-500 backdrop-blur-md">
-        <div className="flex justify-between items-center text-[10px] font-black text-amber-400 uppercase tracking-widest">
+        <div className="flex justify-between items-center text-[10px] font-black text-zinc-500 uppercase tracking-widest">
           <span>Submissions Summary</span>
           <span>Conversion: 16.4%</span>
         </div>
@@ -87,10 +87,10 @@ const CAROUSEL_SLIDES = [
           {[20, 45, 30, 80, 55, 95, 70].map((h, i) => (
             <div key={i} className="flex flex-col items-center gap-1 flex-1">
               <div 
-                className="w-full bg-amber-500/20 hover:bg-amber-500/40 border border-amber-500/30 rounded-t transition-all duration-300"
+                className="w-full bg-zinc-600/20 hover:bg-zinc-600/40 border border-zinc-600/30 rounded-t transition-all duration-300"
                 style={{ height: `${h}%` }}
               />
-              <span className="text-[8px] font-bold text-zinc-500">{['M','T','W','T','F','S','S'][i]}</span>
+              <span className="text-[10px] font-bold text-zinc-500">{['M','T','W','T','F','S','S'][i]}</span>
             </div>
           ))}
         </div>
@@ -105,22 +105,22 @@ const CAROUSEL_SLIDES = [
     badge: "CRM Statuses",
     renderMockup: () => (
       <div className="border border-white/[0.04] bg-white/[0.02] p-5 rounded-2xl space-y-3 select-none animate-fadeIn duration-500 backdrop-blur-md">
-        <div className="flex justify-between items-center text-[10px] font-black text-purple-400 uppercase tracking-widest">
-          <span>Tracking ID: ANSH-48192</span>
-          <span className="text-[9px] bg-purple-500/10 text-purple-400 px-1.5 py-0.5 rounded border border-purple-500/15">Under Review</span>
+        <div className="flex justify-between items-center text-[10px] font-black text-zinc-500 uppercase tracking-widest">
+          <span>Tracking ID: FRM-48192</span>
+          <span className="text-[10.5px] bg-zinc-600/10 text-zinc-500 px-1.5 py-0.5 rounded border border-zinc-600/15">Under Review</span>
         </div>
         <div className="relative pl-6 space-y-2 text-[10px]">
-          <div className="absolute left-1.5 top-1 bottom-1 w-[1px] bg-purple-500/30" />
+          <div className="absolute left-1.5 top-1 bottom-1 w-[1px] bg-zinc-600/30" />
           <div className="relative">
-            <span className="absolute -left-[21px] top-0.5 h-2 w-2 rounded-full bg-emerald-500 border border-emerald-400" />
+            <span className="absolute -left-[21px] top-0.5 h-2 w-2 rounded-full bg-zinc-600 border border-zinc-400" />
             <div className="font-bold text-zinc-200">Form Submitted Successfully</div>
-            <div className="text-[8px] text-zinc-500">June 23, 2026</div>
+            <div className="text-[10px] text-zinc-500">June 23, 2026</div>
           </div>
           <div className="relative">
-            <span className="absolute -left-[21px] top-0.5 h-2 w-2 rounded-full bg-purple-500 border border-purple-400 animate-ping" />
-            <span className="absolute -left-[21px] top-0.5 h-2 w-2 rounded-full bg-purple-500 border border-purple-400" />
+            <span className="absolute -left-[21px] top-0.5 h-2 w-2 rounded-full bg-zinc-600 border border-zinc-500 animate-ping" />
+            <span className="absolute -left-[21px] top-0.5 h-2 w-2 rounded-full bg-zinc-600 border border-zinc-500" />
             <div className="font-bold text-zinc-200">Documents Under Verification</div>
-            <div className="text-[8px] text-zinc-500">Processing logs...</div>
+            <div className="text-[10px] text-zinc-500">Processing logs...</div>
           </div>
         </div>
       </div>
@@ -154,7 +154,6 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
   const [acceptedPolicies, setAcceptedPolicies] = useState(false);
-  const [saathicode, setSaathicode] = useState("");
 
   // Password Requirements (for Sign Up)
   const [hasMinLength, setHasMinLength] = useState(false);
@@ -345,7 +344,6 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
             email: data.user.email,
             name,
             acceptedPolicies: true,
-            saathicode: saathicode || undefined,
           }),
         });
 
@@ -408,25 +406,24 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
     <>
       {/* ── Sign-In Transition Overlay ── */}
       {signingIn && (
-        <div className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#030308]/97 backdrop-blur-md animate-fadeIn">
+        <div className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-white/95 backdrop-blur-md animate-fadeIn">
           {/* Ambient glows */}
-          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-emerald-600/10 rounded-full blur-[140px] pointer-events-none" />
-          <div className="absolute bottom-1/4 left-1/2 -translate-x-1/2 w-[400px] h-[400px] bg-indigo-600/8 rounded-full blur-[120px] pointer-events-none" />
+          <div className="absolute bottom-1/4 left-1/2 -translate-x-1/2 w-[400px] h-[400px] bg-zinc-800/8 rounded-full blur-[120px] pointer-events-none" />
 
           <div className="relative z-10 flex flex-col items-center gap-6 select-none text-center px-6">
             {/* Dual-ring spinner */}
             <div className="relative h-24 w-24">
-              <div className="absolute inset-0 rounded-full border-4 border-emerald-500/15" />
-              <div className="absolute inset-0 rounded-full border-4 border-t-emerald-500 border-r-transparent border-b-transparent border-l-transparent animate-spin" />
-              <div className="absolute inset-2 rounded-full border-2 border-t-transparent border-r-indigo-400/50 border-b-transparent border-l-transparent animate-spin" style={{ animationDirection: 'reverse', animationDuration: '0.9s' }} />
+              <div className="absolute inset-0 rounded-full border-4 border-zinc-600/15" />
+              <div className="absolute inset-0 rounded-full border-4 border-t-zinc-600 border-r-transparent border-b-transparent border-l-transparent animate-spin" />
+              <div className="absolute inset-2 rounded-full border-2 border-t-transparent border-r-zinc-500/50 border-b-transparent border-l-transparent animate-spin" style={{ animationDirection: 'reverse', animationDuration: '0.9s' }} />
               <div className="absolute inset-0 flex items-center justify-center">
-                <Sparkles className="h-8 w-8 text-emerald-400 animate-pulse" />
+                <Sparkles className="h-8 w-8 text-zinc-400 animate-pulse" />
               </div>
             </div>
 
             {/* Title */}
             <div className="space-y-2">
-              <h2 className="text-2xl font-black text-white tracking-tight">
+              <h2 className="text-2xl font-black text-zinc-900 tracking-tight">
                 {signingInMsg.method === "google" ? "Connecting with Google" : "Signing you in"}
                 <span className="inline-flex gap-0.5 ml-1">
                   <span className="animate-bounce" style={{ animationDelay: '0ms' }}>.</span>
@@ -434,7 +431,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
                   <span className="animate-bounce" style={{ animationDelay: '300ms' }}>.</span>
                 </span>
               </h2>
-              <p className="text-sm text-zinc-400 font-semibold max-w-sm leading-relaxed">
+              <p className="text-sm text-zinc-500 font-semibold max-w-sm leading-relaxed">
                 {signingInMsg.method === "google"
                   ? "Redirecting you securely via Google OAuth — making your experience smooth."
                   : `Welcome back${signingInMsg.name ? ", " + signingInMsg.name.split(" ")[0] : ""}! Loading your workspace now.`}
@@ -443,7 +440,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
 
             {/* Identity pill */}
             <div className="flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm">
-              <div className="h-6 w-6 rounded-md bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-extrabold text-[10px]">
+              <div className="h-6 w-6 rounded-md bg-zinc-600/20 border border-zinc-600/30 flex items-center justify-center text-zinc-400 font-extrabold text-[10px]">
                 {signingInMsg.method === "google" ? "G" : signingInMsg.name ? signingInMsg.name.substring(0, 2).toUpperCase() : "AN"}
               </div>
               <span className="text-xs font-bold text-zinc-300 truncate max-w-[220px]">
@@ -453,49 +450,46 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
 
             {/* Progress bar */}
             <div className="w-48 h-1 rounded-full bg-white/10 overflow-hidden">
-              <div className="h-full bg-gradient-to-r from-emerald-500 to-indigo-500 rounded-full animate-pulse" style={{ width: '70%' }} />
+              <div className="h-full bg-gradient-to-r from-zinc-600 to-zinc-600 rounded-full animate-pulse" style={{ width: '70%' }} />
             </div>
           </div>
         </div>
       )}
 
-      <div className="dark bg-[#030308] text-zinc-100 min-h-screen relative flex font-sans overflow-hidden">
+      <div className="bg-white text-zinc-900 min-h-screen relative flex font-sans overflow-hidden">
       {/* Ambient background glowing orbs */}
-      <div className="absolute top-[-10%] right-[-10%] w-[600px] h-[600px] bg-emerald-600/10 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-[-10%] left-[-10%] w-[600px] h-[600px] bg-indigo-600/10 rounded-full blur-[140px] pointer-events-none" />
-      <div className="fixed inset-0 landing-grid-bg pointer-events-none opacity-20" />
 
       {/* Left side: Premium Showcase Carousel */}
-      <div className="w-1/2 hidden lg:flex flex-col justify-between p-16 bg-zinc-950/80 border-r border-white/[0.04] relative z-10 overflow-hidden">
-        <div className="absolute top-1/4 left-1/4 w-[300px] h-[300px] bg-primary/10 rounded-full blur-[100px] pointer-events-none" />
+      <div className="w-1/2 hidden lg:flex flex-col justify-between p-16 bg-[#0a0a0a] border-r border-zinc-800 relative z-10 overflow-hidden">
         
         {/* Brand header */}
         <div className="flex items-center gap-3 select-none">
           <div className="h-14 w-14 flex items-center justify-center overflow-hidden">
             <Image
-              src="/logoAnshapps.png"
-              alt="Ansh Apps Logo"
+              src="/rasim-labs-logo.svg"
+              alt="Rasim Labs Logo"
               width={52}
               height={52}
-              className="h-12 w-12 object-contain"
+              className="h-12 w-12 object-contain invert"
               priority
             />
           </div>
-          <span className="font-black text-2xl tracking-tight text-white">
-            ANSH Forms
-          </span>
+          <div className="flex flex-col leading-none">
+            <span className="font-black text-2xl tracking-tight text-white">Forms</span>
+            <span className="mt-1.5 font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-zinc-400">By Rasim Labs</span>
+          </div>
         </div>
 
         {/* Carousel Content Area */}
         <div className="space-y-8 my-auto relative z-10 max-w-sm">
           <div className="space-y-3.5">
-            <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[9px] font-black tracking-widest uppercase inline-block">
+            <span className="bg-white/5 border border-white/10 text-zinc-300 px-3 py-1 rounded-full text-[10.5px] font-black tracking-widest uppercase inline-block">
               {CAROUSEL_SLIDES[activeSlide].badge}
             </span>
             <h1 className="text-3xl font-black tracking-tight leading-tight text-white min-h-[72px] flex items-start gap-2.5">
               <div>
                 {CAROUSEL_SLIDES[activeSlide].title} <br />
-                <span className="bg-gradient-to-r from-emerald-400 via-sky-400 to-indigo-500 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-zinc-300 via-zinc-400 to-zinc-500 bg-clip-text text-transparent">
                   {CAROUSEL_SLIDES[activeSlide].tagline}
                 </span>
               </div>
@@ -518,7 +512,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
               key={idx}
               onClick={() => setActiveSlide(idx)}
               className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
-                activeSlide === idx ? "w-6 bg-primary" : "w-2 bg-zinc-700 hover:bg-zinc-500"
+                activeSlide === idx ? "w-6 bg-white" : "w-2 bg-zinc-700 hover:bg-zinc-500"
               }`}
               aria-label={`Go to slide ${idx + 1}`}
             />
@@ -533,8 +527,8 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
           <div className="flex items-center gap-2">
             <div className="h-10 w-10 flex items-center justify-center overflow-hidden">
               <Image
-                src="/logoAnshapps.png"
-                alt="Ansh Apps Logo"
+                src="/rasim-labs-logo.svg"
+                alt="Rasim Labs Logo"
                 width={36}
                 height={36}
                 className="h-8.5 w-8.5 object-contain"
@@ -542,14 +536,14 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
               />
             </div>
             <span className="font-black text-xl tracking-tight text-zinc-900 select-none">
-              ANSH Forms
+              Forms
             </span>
           </div>
         </div>
            {resetEmailSent ? (
           <div className="w-full max-w-[380px] space-y-6 text-center animate-fadeIn">
-            <div className="mx-auto h-16 w-16 bg-emerald-500/10 rounded-full flex items-center justify-center border border-emerald-500/25">
-              <Mail className="h-8 w-8 text-emerald-500 animate-pulse" />
+            <div className="mx-auto h-16 w-16 bg-zinc-600/10 rounded-full flex items-center justify-center border border-zinc-600/25">
+              <Mail className="h-8 w-8 text-zinc-600 animate-pulse" />
             </div>
             <div className="space-y-2 select-none">
               <h2 className="text-xl xl:text-2xl font-black text-zinc-900 tracking-tight animate-fadeInDown">
@@ -616,7 +610,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
 
             {/* Divider */}
             {!isForgotPassword && (
-              <div className="flex items-center gap-3 text-[9px] font-black uppercase tracking-wider text-zinc-400 select-none">
+              <div className="flex items-center gap-3 text-[10.5px] font-black uppercase tracking-wider text-zinc-400 select-none">
                 <div className="h-[1px] bg-zinc-200 flex-1" />
                 <span>or continue with email</span>
                 <div className="h-[1px] bg-zinc-200 flex-1" />
@@ -637,7 +631,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
             {/* 1. Name Field (Only on Sign Up) */}
             {isSignUp && (
               <div className="space-y-1 animate-fadeInDown">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                   Full Name
                 </label>
                 <div className="relative">
@@ -656,7 +650,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
 
             {/* 2. Email field */}
             <div className="space-y-1">
-              <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+              <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                 Email Address
               </label>
               <div className="relative">
@@ -675,7 +669,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
             {/* 3. Password field */}
             {!isForgotPassword && (
               <div className="space-y-1 animate-fadeIn">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                   Password
                 </label>
                 <div className="relative">
@@ -704,7 +698,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
                         setIsForgotPassword(true);
                         setError("");
                       }}
-                      className="text-[9px] font-black text-emerald-600 hover:text-emerald-500 uppercase tracking-widest transition-colors cursor-pointer bg-transparent border-none p-0 outline-none"
+                      className="text-[10.5px] font-black text-zinc-800 hover:text-zinc-600 uppercase tracking-widest transition-colors cursor-pointer bg-transparent border-none p-0 outline-none"
                     >
                       Forgot Password?
                     </button>
@@ -716,7 +710,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
             {/* 3b. Confirm Password field (Only on Sign Up) */}
             {isSignUp && (
               <div className="space-y-1 animate-fadeInDown">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                   Confirm Password
                 </label>
                 <div className="relative">
@@ -740,73 +734,54 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
               </div>
             )}
 
-            {/* Helped by ANSH Saathi (Only on Sign Up, Optional) */}
-            {isSignUp && (
-              <div className="space-y-1 animate-fadeInDown">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
-                  Helped by ANSH Saathi
-                </label>
-                <div className="relative">
-                  <Bot className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-zinc-400" />
-                  <input 
-                    type="text" 
-                    value={saathicode}
-                    onChange={(e) => setSaathicode(e.target.value)}
-                    placeholder="e.g. SAATHI-00001"
-                    className="w-full pl-11 pr-4 py-2.5 rounded-xl bg-zinc-50 border border-zinc-200 focus:border-primary/50 text-sm font-semibold text-zinc-900 outline-none transition-all placeholder:text-zinc-400 focus:bg-white animate-fadeIn"
-                  />
-                </div>
-              </div>
-            )}
-
             {/* 4. Password Criteria indicator list (Only on Sign Up when password is entered) */}
             {isSignUp && password.length > 0 && (
               <div className="p-3 bg-zinc-50 rounded-xl border border-zinc-150 space-y-1.5 animate-fadeInDown">
-                <div className="text-[8px] font-black text-zinc-450 uppercase tracking-wider">
+                <div className="text-[10px] font-black text-zinc-450 uppercase tracking-wider">
                   Password Strength Requirements:
                 </div>
                 
                 <div className="grid grid-cols-2 gap-2 text-[10px] font-bold">
                   <div className="flex items-center gap-1.5">
                     {hasMinLength ? (
-                      <Check className="h-3.5 w-3.5 text-emerald-500 shrink-0" />
+                      <Check className="h-3.5 w-3.5 text-zinc-600 shrink-0" />
                     ) : (
                       <X className="h-3.5 w-3.5 text-rose-450 shrink-0" />
                     )}
-                    <span className={hasMinLength ? "text-emerald-600 animate-fadeIn" : "text-zinc-450"}>
+                    <span className={hasMinLength ? "text-zinc-800 animate-fadeIn" : "text-zinc-450"}>
                       Min 8 Characters
                     </span>
                   </div>
 
                   <div className="flex items-center gap-1.5">
                     {hasNumber ? (
-                      <Check className="h-3.5 w-3.5 text-emerald-500 shrink-0" />
+                      <Check className="h-3.5 w-3.5 text-zinc-600 shrink-0" />
                     ) : (
                       <X className="h-3.5 w-3.5 text-rose-450 shrink-0" />
                     )}
-                    <span className={hasNumber ? "text-emerald-600 animate-fadeIn" : "text-zinc-450"}>
+                    <span className={hasNumber ? "text-zinc-800 animate-fadeIn" : "text-zinc-450"}>
                       Contains Number
                     </span>
                   </div>
 
                   <div className="flex items-center gap-1.5">
                     {hasUppercase ? (
-                      <Check className="h-3.5 w-3.5 text-emerald-500 shrink-0" />
+                      <Check className="h-3.5 w-3.5 text-zinc-600 shrink-0" />
                     ) : (
                       <X className="h-3.5 w-3.5 text-rose-450 shrink-0" />
                     )}
-                    <span className={hasUppercase ? "text-emerald-600 animate-fadeIn" : "text-zinc-450"}>
+                    <span className={hasUppercase ? "text-zinc-800 animate-fadeIn" : "text-zinc-450"}>
                       Uppercase Letter
                     </span>
                   </div>
 
                   <div className="flex items-center gap-1.5">
                     {hasSpecialChar ? (
-                      <Check className="h-3.5 w-3.5 text-emerald-500 shrink-0" />
+                      <Check className="h-3.5 w-3.5 text-zinc-600 shrink-0" />
                     ) : (
                       <X className="h-3.5 w-3.5 text-rose-450 shrink-0" />
                     )}
-                    <span className={hasSpecialChar ? "text-emerald-600 animate-fadeIn" : "text-zinc-450"}>
+                    <span className={hasSpecialChar ? "text-zinc-800 animate-fadeIn" : "text-zinc-450"}>
                       Special Character
                     </span>
                   </div>
@@ -820,15 +795,15 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
                   type="checkbox"
                   checked={acceptedPolicies}
                   onChange={(e) => setAcceptedPolicies(e.target.checked)}
-                  className="mt-0.5 h-4 w-4 rounded border-zinc-300 text-emerald-600 focus:ring-emerald-500/30 cursor-pointer shrink-0"
+                  className="mt-0.5 h-4 w-4 rounded border-zinc-300 text-zinc-800 focus:ring-zinc-600/30 cursor-pointer shrink-0"
                 />
                 <span className="text-[11px] text-zinc-600 font-semibold leading-relaxed">
                   I agree to the{" "}
-                  <Link href="/terms" target="_blank" className="text-emerald-600 hover:text-emerald-500 font-bold underline underline-offset-2">
+                  <Link href="/terms" target="_blank" className="text-zinc-800 hover:text-zinc-600 font-bold underline underline-offset-2">
                     Terms & Conditions
                   </Link>{" "}
                   and{" "}
-                  <Link href="/privacy" target="_blank" className="text-emerald-600 hover:text-emerald-500 font-bold underline underline-offset-2">
+                  <Link href="/privacy" target="_blank" className="text-zinc-800 hover:text-zinc-600 font-bold underline underline-offset-2">
                     Privacy Policy
                   </Link>
                   .
@@ -840,7 +815,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
             <button 
               type="submit"
               disabled={isLoading || isGoogleLoading || (isSignUp && !acceptedPolicies)}
-              className="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-indigo-500 hover:from-emerald-500/95 hover:to-indigo-500/95 text-white font-extrabold text-xs uppercase tracking-widest transition-all shadow-lg shadow-emerald-500/10 hover:shadow-emerald-500/20 hover:scale-[1.01] duration-300 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-40 disabled:pointer-events-none mt-2"
+              className="w-full py-3 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-white font-extrabold text-xs uppercase tracking-widest transition-all shadow-lg shadow-zinc-600/10 hover:shadow-zinc-600/20 hover:scale-[1.01] duration-300 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-40 disabled:pointer-events-none mt-2"
             >
               {isLoading ? (
                 <span className="flex items-center gap-2">
@@ -867,7 +842,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
                     setError("");
                   }}
                   type="button"
-                  className="text-emerald-600 hover:text-emerald-500 font-black transition-colors cursor-pointer bg-transparent border-none p-0 outline-none"
+                  className="text-zinc-800 hover:text-zinc-600 font-black transition-colors cursor-pointer bg-transparent border-none p-0 outline-none"
                 >
                   Sign In
                 </button>
@@ -878,7 +853,7 @@ export default function LoginPage({ initialIsSignUp = false }: { initialIsSignUp
                 <button
                   onClick={toggleAuthMode}
                   type="button"
-                  className="text-emerald-600 hover:text-emerald-500 font-black transition-colors cursor-pointer bg-transparent border-none p-0 outline-none"
+                  className="text-zinc-800 hover:text-zinc-600 font-black transition-colors cursor-pointer bg-transparent border-none p-0 outline-none"
                 >
                   {isSignUp ? "Sign In" : "Sign Up"}
                 </button>

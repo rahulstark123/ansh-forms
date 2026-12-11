@@ -449,11 +449,11 @@ export default function LandingPagesPage() {
                 <div className="space-y-3">
                   <div className="flex justify-between items-center select-none text-[10px] text-slate-400 font-mono">
                     <div className="flex gap-1.5 items-center">
-                      <span className="bg-primary/10 text-primary border border-primary/20 px-2 py-0.5 rounded font-black uppercase text-[8px]">
+                      <span className="bg-primary/10 text-primary border border-primary/20 px-2 py-0.5 rounded font-black uppercase text-[10px]">
                         LP Portal
                       </span>
                       <span className={cn(
-                        "px-1.5 py-0.5 rounded text-[8px] font-black uppercase border",
+                        "px-1.5 py-0.5 rounded text-[10px] font-black uppercase border",
                         isArchived
                           ? "bg-slate-500/10 text-slate-500 border-slate-500/20"
                           : page.isPublished
@@ -478,15 +478,15 @@ export default function LandingPagesPage() {
 
                   <div className="grid grid-cols-3 gap-2 bg-slate-50/50 dark:bg-slate-900/30 p-2.5 rounded-xl border border-border/40 text-center font-mono select-none">
                     <div>
-                      <span className="text-[8px] font-black uppercase text-slate-400 block">Traffic</span>
+                      <span className="text-[10px] font-black uppercase text-slate-400 block">Traffic</span>
                       <span className="text-xs font-black text-slate-700 dark:text-zinc-350">{page.views}</span>
                     </div>
                     <div>
-                      <span className="text-[8px] font-black uppercase text-slate-400 block">Leads</span>
+                      <span className="text-[10px] font-black uppercase text-slate-400 block">Leads</span>
                       <span className="text-xs font-black text-slate-700 dark:text-zinc-350">{page._count.submissions}</span>
                     </div>
                     <div>
-                      <span className="text-[8px] font-black uppercase text-slate-400 block">Conv</span>
+                      <span className="text-[10px] font-black uppercase text-slate-400 block">Conv</span>
                       <span className="text-xs font-black text-slate-700 dark:text-zinc-350">{conv}</span>
                     </div>
                   </div>
@@ -669,7 +669,7 @@ export default function LandingPagesPage() {
                             <div className="text-xs font-black text-slate-800 dark:text-zinc-100 flex items-center justify-between">
                               <span>{item.title}</span>
                               <span className={cn(
-                                "text-[8px] font-black px-1.5 py-0.5 rounded uppercase border",
+                                "text-[10px] font-black px-1.5 py-0.5 rounded uppercase border",
                                 item.color === "purple" && "text-purple-500 bg-purple-500/10 border-purple-500/20",
                                 item.color === "amber" && "text-amber-500 bg-amber-500/10 border-amber-500/20",
                                 item.color === "ocean" && "text-sky-500 bg-sky-500/10 border-sky-500/20"
@@ -682,7 +682,7 @@ export default function LandingPagesPage() {
                             </p>
                           </div>
                           {forms.length === 0 && (
-                            <div className="text-[8px] font-black text-rose-500 mt-3">
+                            <div className="text-[10px] font-black text-rose-500 mt-3">
                               Requires at least 1 Form created to connect
                             </div>
                           )}

@@ -91,7 +91,7 @@ export default function StatusTrackerPage() {
             <ArrowLeft className="h-4 w-4" />
           </button>
           <div>
-            <span className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Application Tracking</span>
+            <span className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Application Tracking</span>
             <h3 className="text-sm font-black text-slate-800 truncate leading-none mt-0.5">
               {data?.formTitle || "Status Tracker"}
             </h3>
@@ -150,11 +150,11 @@ export default function StatusTrackerPage() {
             {/* Submission card details */}
             <div className="flex justify-between items-center text-xs font-semibold select-none">
               <div>
-                <div className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Tracking Code</div>
+                <div className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Tracking Code</div>
                 <div className="text-sm font-mono font-black text-slate-800 mt-0.5">{data.submission.customId}</div>
               </div>
               <div className="text-right">
-                <div className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Last Activity</div>
+                <div className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Last Activity</div>
                 <div className="text-[11px] font-bold mt-0.5">
                   {new Date(data.submission.updatedAt).toLocaleDateString("en-IN", {
                     day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit"
@@ -255,7 +255,7 @@ export default function StatusTrackerPage() {
               <div className="p-4 bg-slate-50 border border-border/80 rounded-2xl flex gap-2.5 items-start text-xs font-semibold animate-fadeIn">
                 <MessageSquare className="h-4.5 w-4.5 text-primary shrink-0 mt-0.5 animate-float" />
                 <div>
-                  <div className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Workspace Administrator Note</div>
+                  <div className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Workspace Administrator Note</div>
                   <p className="text-slate-600 leading-relaxed mt-1 italic font-bold">
                     "{data.submission.statusComment}"
                   </p>

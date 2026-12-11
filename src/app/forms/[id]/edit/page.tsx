@@ -125,7 +125,7 @@ export default function FormBuilderPage() {
             headerTitle: data.form.title,
             headerSubtitle: data.form.description || "Complete the form below.",
             footerEnabled: true,
-            footerText: "Powered by ANSH Forms",
+            footerText: "Powered by Forms",
             canvasBackground: "gradient",
             ...(typeof data.form.settings === "string" ? JSON.parse(data.form.settings) : data.form.settings)
           }
@@ -385,7 +385,7 @@ export default function FormBuilderPage() {
   const footerEnabled = activeForm.settings?.footerEnabled ?? true;
   const headerTitle = activeForm.settings?.headerTitle || activeForm.title || "Untitled Form";
   const headerSubtitle = activeForm.settings?.headerSubtitle || activeForm.description || "Please fill in the details below.";
-  const footerText = activeForm.settings?.footerText || "Powered by ANSH Forms";
+  const footerText = activeForm.settings?.footerText || "Powered by Forms";
 
   return (
     <div className="form-builder flex h-full min-h-0 flex-col">
@@ -413,7 +413,7 @@ export default function FormBuilderPage() {
                 {activeForm.title}
               </h1>
               <span className={cn(
-                "shrink-0 rounded-full border px-2 py-0.5 text-[8px] font-black uppercase",
+                "shrink-0 rounded-full border px-2 py-0.5 text-[10px] font-black uppercase",
                 activeForm.isPublished
                   ? "bg-emerald-500/10 text-emerald-500 border-emerald-500/20"
                   : "bg-slate-500/10 text-slate-500 border-slate-500/20"
@@ -565,7 +565,7 @@ export default function FormBuilderPage() {
                     type="button"
                     onClick={() => setActiveLeftTab(tab.id as "general" | "branding" | "design")}
                     className={cn(
-                      "flex-1 py-2 px-2 rounded-lg text-[9px] font-black uppercase tracking-wider flex items-center justify-center gap-1 cursor-pointer transition-all",
+                      "flex-1 py-2 px-2 rounded-lg text-[10.5px] font-black uppercase tracking-wider flex items-center justify-center gap-1 cursor-pointer transition-all",
                       activeLeftTab === tab.id
                         ? "bg-primary/10 text-primary border border-primary/20"
                         : "text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
@@ -777,7 +777,7 @@ export default function FormBuilderPage() {
                 </span>
                 
                 <div className="space-y-1">
-                  <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Success Header Title</label>
+                  <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Success Header Title</label>
                   <input
                     type="text"
                     value={activeForm.settings?.thankYouTitle || ""}
@@ -790,7 +790,7 @@ export default function FormBuilderPage() {
                 </div>
 
                 <div className="space-y-1">
-                  <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Success Detail Message</label>
+                  <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Success Detail Message</label>
                   <textarea
                     value={activeForm.settings?.thankYouMessage || ""}
                     onChange={(e) => {
@@ -835,7 +835,7 @@ export default function FormBuilderPage() {
               {(activeForm.settings?.headerEnabled ?? true) && (
                 <div className="space-y-2">
                   <div className="space-y-1">
-                    <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Header Title</label>
+                    <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Header Title</label>
                     <input
                       type="text"
                       value={activeForm.settings?.headerTitle || ""}
@@ -847,7 +847,7 @@ export default function FormBuilderPage() {
                     />
                   </div>
                   <div className="space-y-1">
-                    <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Header Subtitle</label>
+                    <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Header Subtitle</label>
                     <textarea
                       value={activeForm.settings?.headerSubtitle || ""}
                       onChange={(e) => {
@@ -887,7 +887,7 @@ export default function FormBuilderPage() {
 
               {(activeForm.settings?.footerEnabled ?? true) && (
                 <div className="space-y-1">
-                  <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Footer Text</label>
+                  <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Footer Text</label>
                   <input
                     type="text"
                     value={activeForm.settings?.footerText || ""}
@@ -1035,7 +1035,7 @@ export default function FormBuilderPage() {
                     <label className="text-[10px] font-black uppercase text-slate-400 tracking-wider block">Footer Contact Details</label>
                     <div className="grid grid-cols-2 gap-2">
                       <div>
-                        <label className="text-[8px] font-black uppercase text-slate-400">Email Address</label>
+                        <label className="text-[10px] font-black uppercase text-slate-400">Email Address</label>
                         <input
                           type="email"
                           value={activeForm.landingPage?.contactEmail || ""}
@@ -1048,7 +1048,7 @@ export default function FormBuilderPage() {
                         />
                       </div>
                       <div>
-                        <label className="text-[8px] font-black uppercase text-slate-400">Phone Number</label>
+                        <label className="text-[10px] font-black uppercase text-slate-400">Phone Number</label>
                         <input
                           type="text"
                           value={activeForm.landingPage?.contactPhone || ""}
@@ -1116,7 +1116,7 @@ export default function FormBuilderPage() {
                     setSelectedFieldId(null);
                     setSelectedCanvasSection("background");
                   }}
-                  className="rounded-md border border-border/70 px-2 py-1 text-[9px] font-black uppercase tracking-wider text-slate-500 hover:text-slate-700 dark:text-zinc-350 dark:hover:text-zinc-100 cursor-pointer"
+                  className="rounded-md border border-border/70 px-2 py-1 text-[10.5px] font-black uppercase tracking-wider text-slate-500 hover:text-slate-700 dark:text-zinc-350 dark:hover:text-zinc-100 cursor-pointer"
                 >
                   Background
                 </button>
@@ -1173,11 +1173,11 @@ export default function FormBuilderPage() {
                       <div className="flex justify-between items-center mb-2 select-none">
                         <div className="flex items-center gap-2">
                           <Icon className="h-4 w-4 text-slate-400 dark:text-zinc-400" />
-                          <span className="builder-field-meta text-[9px] font-black uppercase text-slate-400 font-mono tracking-wider">
+                          <span className="builder-field-meta text-[10.5px] font-black uppercase text-slate-400 font-mono tracking-wider">
                             {field.type} Field
                           </span>
                           {field.required && (
-                            <span className="text-[9px] font-black text-rose-500 dark:text-rose-400 uppercase tracking-wider">
+                            <span className="text-[10.5px] font-black text-rose-500 dark:text-rose-400 uppercase tracking-wider">
                               * Required
                             </span>
                           )}
@@ -1265,7 +1265,7 @@ export default function FormBuilderPage() {
                       <>
                   {/* Field Label */}
                   <div className="space-y-1">
-                    <label className="builder-panel-title text-[9px] font-black uppercase text-slate-400 tracking-wider">
+                    <label className="builder-panel-title text-[10.5px] font-black uppercase text-slate-400 tracking-wider">
                       {selectedField.type === "section" ? "Section Title" : selectedField.type === "consent" ? "Consent Heading" : "Question Label"}
                     </label>
                     <input
@@ -1279,7 +1279,7 @@ export default function FormBuilderPage() {
                   {/* Placeholder / description */}
                   {!fieldConfig?.hidePlaceholder && (
                     <div className="space-y-1">
-                      <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">
+                      <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">
                         {selectedField.type === "section" ? "Section Description" : selectedField.type === "consent" ? "Agreement Text" : "Placeholder Hint"}
                       </label>
                       <input
@@ -1293,7 +1293,7 @@ export default function FormBuilderPage() {
 
                   {selectedField.type === "consent" && (
                     <div className="space-y-1">
-                      <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Agreement Text</label>
+                      <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Agreement Text</label>
                       <textarea
                         value={selectedField.placeholder || ""}
                         onChange={(e) => updateFieldDetails(selectedFieldId, { placeholder: e.target.value })}
@@ -1305,7 +1305,7 @@ export default function FormBuilderPage() {
 
                   {selectedField.type === "section" && (
                     <div className="space-y-1">
-                      <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Section Description</label>
+                      <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Section Description</label>
                       <textarea
                         value={selectedField.placeholder || ""}
                         onChange={(e) => updateFieldDetails(selectedFieldId, { placeholder: e.target.value })}
@@ -1317,10 +1317,10 @@ export default function FormBuilderPage() {
 
                   {selectedField.type === "scale" && (
                     <div className="space-y-3 pt-1 border-t border-border/40">
-                      <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider block">Scale Range</label>
+                      <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider block">Scale Range</label>
                       <div className="grid grid-cols-2 gap-2">
                         <div className="space-y-1">
-                          <span className="text-[9px] font-bold text-slate-400">Min</span>
+                          <span className="text-[10.5px] font-bold text-slate-400">Min</span>
                           <input
                             type="number"
                             min={0}
@@ -1331,7 +1331,7 @@ export default function FormBuilderPage() {
                           />
                         </div>
                         <div className="space-y-1">
-                          <span className="text-[9px] font-bold text-slate-400">Max</span>
+                          <span className="text-[10.5px] font-bold text-slate-400">Max</span>
                           <input
                             type="number"
                             min={2}
@@ -1344,7 +1344,7 @@ export default function FormBuilderPage() {
                       </div>
                       <div className="grid grid-cols-2 gap-2">
                         <div className="space-y-1">
-                          <span className="text-[9px] font-bold text-slate-400">Low Label</span>
+                          <span className="text-[10.5px] font-bold text-slate-400">Low Label</span>
                           <input
                             type="text"
                             value={selectedField.scaleMinLabel || ""}
@@ -1354,7 +1354,7 @@ export default function FormBuilderPage() {
                           />
                         </div>
                         <div className="space-y-1">
-                          <span className="text-[9px] font-bold text-slate-400">High Label</span>
+                          <span className="text-[10.5px] font-bold text-slate-400">High Label</span>
                           <input
                             type="text"
                             value={selectedField.scaleMaxLabel || ""}
@@ -1369,7 +1369,7 @@ export default function FormBuilderPage() {
 
                   {selectedField.type === "currency" && (
                     <div className="space-y-1 pt-1 border-t border-border/40">
-                      <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Currency</label>
+                      <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Currency</label>
                       <CurrencySelect
                         value={selectedField.currencyCode || "INR"}
                         onChange={(code, symbol) =>
@@ -1398,7 +1398,7 @@ export default function FormBuilderPage() {
                   {/* Multi-choices builder options */}
                   {["dropdown", "radio", "checkbox"].includes(selectedField.type) && (
                     <div className="space-y-2.5 pt-2 border-t border-border/40">
-                      <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider block">Choices / Options</label>
+                      <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider block">Choices / Options</label>
                       
                       <div className="space-y-1.5 max-h-36 overflow-y-auto pr-1">
                         {activeForm.fields.find((f) => f.id === selectedFieldId)?.options?.map((opt, oIdx) => (
@@ -1456,7 +1456,7 @@ export default function FormBuilderPage() {
             ) : selectedCanvasSection === "header" ? (
               <div className="space-y-4 animate-fadeIn">
                 <div className="space-y-1.5">
-                  <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider block">Header Visibility</label>
+                  <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider block">Header Visibility</label>
                   <div className="flex items-center gap-2">
                     <button
                       type="button"
@@ -1483,7 +1483,7 @@ export default function FormBuilderPage() {
                 {(activeForm.settings?.headerEnabled ?? true) && (
                   <>
                     <div className="space-y-1">
-                      <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Header Title</label>
+                      <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Header Title</label>
                       <input
                         type="text"
                         value={activeForm.settings?.headerTitle || ""}
@@ -1495,7 +1495,7 @@ export default function FormBuilderPage() {
                       />
                     </div>
                     <div className="space-y-1">
-                      <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Header Subtitle</label>
+                      <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Header Subtitle</label>
                       <textarea
                         value={activeForm.settings?.headerSubtitle || ""}
                         onChange={(e) => {
@@ -1511,7 +1511,7 @@ export default function FormBuilderPage() {
             ) : selectedCanvasSection === "footer" ? (
               <div className="space-y-4 animate-fadeIn">
                 <div className="space-y-1.5">
-                  <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider block">Footer Visibility</label>
+                  <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider block">Footer Visibility</label>
                   <div className="flex items-center gap-2">
                     <button
                       type="button"
@@ -1536,7 +1536,7 @@ export default function FormBuilderPage() {
                 </div>
                 {(activeForm.settings?.footerEnabled ?? true) && (
                   <div className="space-y-1">
-                    <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider">Footer Text</label>
+                    <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider">Footer Text</label>
                     <input
                       type="text"
                       value={activeForm.settings?.footerText || ""}
@@ -1551,7 +1551,7 @@ export default function FormBuilderPage() {
               </div>
             ) : selectedCanvasSection === "background" ? (
               <div className="space-y-3 animate-fadeIn">
-                <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider block">Choose Background</label>
+                <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider block">Choose Background</label>
                 <div className="grid grid-cols-2 gap-2">
                   {DESIGN_BACKGROUNDS.map((bg) => (
                     <button
@@ -1562,7 +1562,7 @@ export default function FormBuilderPage() {
                         setDirty(true);
                       }}
                       className={cn(
-                        "rounded-lg border px-2 py-1.5 text-[9px] font-black uppercase tracking-wider cursor-pointer",
+                        "rounded-lg border px-2 py-1.5 text-[10.5px] font-black uppercase tracking-wider cursor-pointer",
                         (activeForm.settings?.canvasBackground || "gradient") === bg.id
                           ? "border-primary bg-primary/10 text-primary"
                           : "border-border/70 text-slate-500 dark:text-zinc-400 hover:text-slate-700 dark:hover:text-zinc-200"

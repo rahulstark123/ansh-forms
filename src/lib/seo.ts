@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { SITE_URL, SITE_NAME, DEFAULT_TITLE, DEFAULT_DESCRIPTION, SEO_KEYWORDS, GOOGLE_SITE_VERIFICATION } from "./site";
+import { SITE_URL, SITE_NAME, DEFAULT_TITLE, DEFAULT_DESCRIPTION, SEO_KEYWORDS, GOOGLE_SITE_VERIFICATION, PARENT_NAME, PARENT_URL } from "./site";
 import { WHAT_FORMS_DOES, LANDING_FAQS } from "./landing-seo";
 
 interface MetadataProps {
@@ -26,8 +26,8 @@ export function buildSiteMetadata({
     keywords: SEO_KEYWORDS,
     applicationName: SITE_NAME,
     publisher: SITE_NAME,
-    creator: "ANSH Apps",
-    authors: [{ name: "ANSH Apps", url: "https://anshapps.com" }],
+    creator: PARENT_NAME,
+    authors: [{ name: PARENT_NAME, url: PARENT_URL }],
     verification: {
       google: GOOGLE_SITE_VERIFICATION || undefined,
     },
@@ -48,7 +48,7 @@ export function buildSiteMetadata({
       description: finalDescription,
     },
     icons: {
-      icon: "/anshFavicon.png",
+      icon: "/rasim-labs-logo.svg",
     },
   };
 
@@ -68,7 +68,7 @@ export function buildWebSiteNameJsonLd() {
     "@type": "WebSite",
     "@id": `${SITE_URL}/#website`,
     "name": SITE_NAME,
-    "alternateName": ["ANSH Forms App", "Ansh Forms"],
+    "alternateName": ["Forms App", "Forms"],
     "url": `${SITE_URL}/`
   };
 }
@@ -82,8 +82,8 @@ export function buildLandingJsonLd() {
     "url": SITE_URL,
     "parentOrganization": {
       "@type": "Organization",
-      "name": "ANSH Apps",
-      "url": "https://anshapps.com"
+      "name": PARENT_NAME,
+      "url": PARENT_URL
     }
   };
 

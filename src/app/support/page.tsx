@@ -542,7 +542,7 @@ function TicketDrawer({
                   <div className="max-w-[85%] min-w-0 rounded-2xl rounded-br-md border border-border/50 bg-primary/10 px-4 py-3 space-y-1">
                     <div className="flex items-center justify-between gap-3 min-w-0">
                       <p className="text-[10px] font-black text-foreground truncate">{detail.name}</p>
-                      <p className="text-[9px] text-muted-foreground font-semibold shrink-0">{timeAgo(detail.createdAt)}</p>
+                      <p className="text-[10.5px] text-muted-foreground font-semibold shrink-0">{timeAgo(detail.createdAt)}</p>
                     </div>
                     <p className="text-sm text-foreground font-semibold whitespace-pre-wrap break-words [overflow-wrap:anywhere] leading-relaxed">
                       {detail.description}
@@ -573,9 +573,9 @@ function TicketDrawer({
                   >
                     <div className="flex items-center justify-between gap-3 min-w-0">
                       <p className="text-[10px] font-black text-foreground truncate">
-                        {reply.isAdmin ? reply.authorName || "ANSH Support" : reply.authorName || "You"}
+                        {reply.isAdmin ? reply.authorName || "Forms Support" : reply.authorName || "You"}
                       </p>
-                      <p className="text-[9px] text-muted-foreground font-semibold shrink-0">
+                      <p className="text-[10.5px] text-muted-foreground font-semibold shrink-0">
                         {timeAgo(reply.createdAt)}
                       </p>
                     </div>
@@ -620,7 +620,7 @@ function TicketDrawer({
                 {sending ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
               </button>
             </div>
-            <p className="text-[9px] text-muted-foreground font-semibold text-center">
+            <p className="text-[10.5px] text-muted-foreground font-semibold text-center">
               Press Enter to send · Shift+Enter for new line
             </p>
           </div>

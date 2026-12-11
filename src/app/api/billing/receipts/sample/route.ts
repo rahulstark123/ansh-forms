@@ -17,8 +17,8 @@ export async function GET(req: Request) {
       ownerName: "Rahul Raj",
       ownerEmail: "rahul@acme.com",
       ownerPhone: "+91 98765 43210",
-      description: "ANSH Forms Pro Plan Subscription",
-      planLabel: "ANSH Forms Pro Plan",
+      description: "Forms Pro Plan Subscription",
+      planLabel: "Forms Pro Plan",
       qty: 1,
       amountMinor: isINR ? 47100 : 500, // 471.00 INR (rounded 399 + 18% GST) or 5.00 USD
       currency: mockCurrency,

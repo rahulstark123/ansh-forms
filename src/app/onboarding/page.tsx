@@ -143,16 +143,16 @@ export default function OnboardingPage() {
         <div className="flex items-center gap-3">
           <div className="h-12 w-12 flex items-center justify-center overflow-hidden">
             <Image
-              src="/logoAnshapps.png"
-              alt="Ansh Apps Logo"
+              src="/rasim-labs-logo.svg"
+              alt="Rasim Labs Logo"
               width={42}
               height={42}
-              className="h-10 w-10 object-contain"
+              className="h-10 w-10 object-contain invert"
               priority
             />
           </div>
           <span className="font-black text-2xl tracking-tight text-white uppercase">
-            ANSH FORMS
+            FORMS
           </span>
         </div>
 
@@ -225,7 +225,7 @@ export default function OnboardingPage() {
         <div className="flex flex-col items-start gap-3">
           <MsmeBadge />
           <div className="text-[11px] text-zinc-500 font-bold tracking-wide">
-            © {new Date().getFullYear()} ANSH APPS. All rights reserved.
+            © {new Date().getFullYear()} Forms, an initiative by Rasim Labs. All rights reserved.
           </div>
         </div>
       </div>
@@ -262,7 +262,7 @@ export default function OnboardingPage() {
           {step === 1 && (
             <form onSubmit={handleNext} className="space-y-4">
               <div className="space-y-1">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                   Full Name
                 </label>
                 <div className="relative">
@@ -279,7 +279,7 @@ export default function OnboardingPage() {
               </div>
 
               <div className="space-y-1">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                   Email Address
                 </label>
                 <div className="relative">
@@ -290,7 +290,7 @@ export default function OnboardingPage() {
                     disabled
                     className="w-full pl-11 pr-24 py-2.5 rounded-xl bg-zinc-100 border border-zinc-200 text-sm font-semibold text-zinc-500 outline-none cursor-not-allowed"
                   />
-                  <span className="absolute right-3 top-1/2 -translate-y-1/2 text-[8px] font-black uppercase text-emerald-600 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20 flex items-center gap-1 select-none">
+                  <span className="absolute right-3 top-1/2 -translate-y-1/2 text-[10px] font-black uppercase text-emerald-600 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20 flex items-center gap-1 select-none">
                     <Check className="h-2.5 w-2.5" />
                     Verified
                   </span>
@@ -298,7 +298,7 @@ export default function OnboardingPage() {
               </div>
 
               <div className="space-y-1">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                   Phone Number <span className="text-rose-500">*</span>
                 </label>
                 <div className="onboarding-phone-field w-full flex items-center gap-1 pl-3 pr-4 py-2.5 rounded-xl bg-zinc-50 border border-zinc-200 focus-within:border-emerald-500/40 focus-within:ring-2 focus-within:ring-emerald-500/10 focus-within:bg-white transition-all">
@@ -315,7 +315,7 @@ export default function OnboardingPage() {
 
               <div className="grid grid-cols-1 gap-4">
                 <div className="space-y-1">
-                  <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                  <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                     Your Job Title
                   </label>
                   <div className="group relative">
@@ -340,7 +340,7 @@ export default function OnboardingPage() {
                 </div>
 
                 <div className="space-y-1">
-                  <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                  <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                     Department
                   </label>
                   <div className="group relative">
@@ -381,7 +381,7 @@ export default function OnboardingPage() {
           {step === 2 && (
             <form onSubmit={handleNext} className="space-y-4">
               <div className="space-y-1">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                   Workspace Name
                 </label>
                 <div className="relative">
@@ -398,7 +398,7 @@ export default function OnboardingPage() {
               </div>
 
               <div className="space-y-1">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                   Workspace Industry
                 </label>
                 <div className="group relative">
@@ -424,7 +424,7 @@ export default function OnboardingPage() {
 
               {/* Accent Color Picker Box */}
               <div className="space-y-2">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                   Workspace Accent Theme
                 </label>
                 <div className="grid grid-cols-5 gap-2 select-none pt-1">
@@ -474,7 +474,7 @@ export default function OnboardingPage() {
           {step === 3 && (
             <form onSubmit={handleCompleteSetup} className="space-y-4">
               <div className="space-y-1">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                   First Form Title
                 </label>
                 <div className="relative">
@@ -492,7 +492,7 @@ export default function OnboardingPage() {
 
               {/* Template cards lists */}
               <div className="space-y-2">
-                <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                   Starter Template
                 </label>
                 <div className="grid grid-cols-2 gap-3 pt-1 select-none">
@@ -514,7 +514,7 @@ export default function OnboardingPage() {
                     >
                       <div>
                         <div className="text-[11px] font-black text-zinc-800">{tpl.name}</div>
-                        <p className="text-[9px] text-zinc-500 leading-snug mt-1 font-semibold line-clamp-2">
+                        <p className="text-[10.5px] text-zinc-500 leading-snug mt-1 font-semibold line-clamp-2">
                           {tpl.desc}
                         </p>
                       </div>

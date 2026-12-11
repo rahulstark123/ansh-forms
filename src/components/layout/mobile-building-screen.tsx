@@ -12,11 +12,11 @@ export function MobileBuildingScreen() {
       <div className="relative z-10 max-w-sm space-y-6">
         <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.03]">
           <Image
-            src="/logoAnshapps.png"
-            alt="Ansh Apps"
+            src="/rasim-labs-logo.svg"
+            alt="Rasim Labs"
             width={44}
             height={44}
-            className="h-11 w-11 object-contain"
+            className="h-11 w-11 object-contain invert"
             priority
           />
         </div>
@@ -30,7 +30,7 @@ export function MobileBuildingScreen() {
             Mobile experience is in building phase
           </h1>
           <p className="text-sm font-semibold text-zinc-400 leading-relaxed">
-            ANSH Forms workspace is optimized for desktop web right now. Please open this app on a larger screen or use your browser&apos;s desktop view.
+            Forms workspace is optimized for desktop web right now. Please open this app on a larger screen or use your browser&apos;s desktop view.
           </p>
         </div>
 

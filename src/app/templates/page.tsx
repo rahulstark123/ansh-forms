@@ -317,7 +317,7 @@ export default function TemplatesPage() {
 
               {/* Header */}
               <div className="space-y-1.5 pr-8">
-                <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[9px] font-black tracking-widest uppercase inline-block">
+                <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[10.5px] font-black tracking-widest uppercase inline-block">
                   Template Preview
                 </span>
                 <h3 className="text-xl font-black text-slate-800 dark:text-zinc-100">

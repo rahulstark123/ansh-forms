@@ -25,11 +25,11 @@ const CAROUSEL_SLIDES = [
         </div>
         <div className="space-y-2">
           <div className="flex items-center gap-2 text-[11px] text-zinc-400 bg-white/[0.02] px-3 py-1.5 rounded-lg border border-white/[0.03]">
-            <span className="h-4 w-4 rounded-full bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-[9px]">1</span>
+            <span className="h-4 w-4 rounded-full bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-[10.5px]">1</span>
             <span>Parent Contact Details</span>
           </div>
           <div className="flex items-center gap-2 text-[11px] text-zinc-400 bg-white/[0.02] px-3 py-1.5 rounded-lg border border-white/[0.03]">
-            <span className="h-4 w-4 rounded-full bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-[9px]">2</span>
+            <span className="h-4 w-4 rounded-full bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-[10.5px]">2</span>
             <span>Student DOB & Previous Grade</span>
           </div>
         </div>
@@ -37,23 +37,23 @@ const CAROUSEL_SLIDES = [
     )
   },
   {
-    title: "Landing Pages USP",
-    tagline: "Forms Into Websites",
-    description: "Every form automatically spawns an optimized landing page with hero header, FAQs list, and footer contact cards.",
+    title: "AI Form Builder",
+    tagline: "Smart Form Generation",
+    description: "Describe your requirements in plain text and generate tailored form schemas with custom fields, validations, and styling instantly.",
     icon: Compass,
-    badge: "CMS Publishing",
+    badge: "AI Generation",
     renderMockup: () => (
       <div className="border border-white/[0.04] bg-white/[0.02] p-5 rounded-2xl space-y-3.5 select-none animate-fadeIn duration-500 backdrop-blur-md">
         <div className="flex justify-between items-center text-[10px] font-black text-sky-400 uppercase tracking-widest">
           <span>Live URL Preview</span>
-          <span className="text-[9px] bg-sky-500/10 text-sky-400 px-1.5 py-0.5 rounded border border-sky-500/15">Active Website</span>
+          <span className="text-[10.5px] bg-sky-500/10 text-sky-400 px-1.5 py-0.5 rounded border border-sky-500/15">Active Website</span>
         </div>
         <div className="space-y-1">
           <div className="text-xs font-black text-zinc-100">Admission Open 2026 🎒</div>
-          <div className="text-[9px] text-zinc-500">Apply online for early childhood programs</div>
+          <div className="text-[10.5px] text-zinc-500">Apply online for early childhood programs</div>
         </div>
         <div className="h-[2px] bg-gradient-to-r from-sky-500 to-transparent w-full" />
-        <div className="flex gap-2 text-[9px]">
+        <div className="flex gap-2 text-[10.5px]">
           <span className="px-2 py-0.5 rounded bg-zinc-800 text-zinc-400 border border-white/[0.05]">Hero Header</span>
           <span className="px-2 py-0.5 rounded bg-zinc-800 text-zinc-400 border border-white/[0.05]">FAQs Section</span>
           <span className="px-2 py-0.5 rounded bg-zinc-800 text-zinc-400 border border-white/[0.05]">Form Card</span>
@@ -80,7 +80,7 @@ const CAROUSEL_SLIDES = [
                 className="w-full bg-amber-500/20 hover:bg-amber-500/40 border border-amber-500/30 rounded-t transition-all duration-300"
                 style={{ height: `${h}%` }}
               />
-              <span className="text-[8px] font-bold text-zinc-500">{['M','T','W','T','F','S','S'][i]}</span>
+              <span className="text-[10px] font-bold text-zinc-500">{['M','T','W','T','F','S','S'][i]}</span>
             </div>
           ))}
         </div>
@@ -96,21 +96,21 @@ const CAROUSEL_SLIDES = [
     renderMockup: () => (
       <div className="border border-white/[0.04] bg-white/[0.02] p-5 rounded-2xl space-y-3 select-none animate-fadeIn duration-500 backdrop-blur-md">
         <div className="flex justify-between items-center text-[10px] font-black text-purple-400 uppercase tracking-widest">
-          <span>Tracking ID: ANSH-48192</span>
-          <span className="text-[9px] bg-purple-500/10 text-purple-400 px-1.5 py-0.5 rounded border border-purple-500/15">Under Review</span>
+          <span>Tracking ID: FRM-48192</span>
+          <span className="text-[10.5px] bg-purple-500/10 text-purple-400 px-1.5 py-0.5 rounded border border-purple-500/15">Under Review</span>
         </div>
         <div className="relative pl-6 space-y-2 text-[10px]">
           <div className="absolute left-1.5 top-1 bottom-1 w-[1px] bg-purple-500/30" />
           <div className="relative">
             <span className="absolute -left-[21px] top-0.5 h-2 w-2 rounded-full bg-emerald-500 border border-emerald-400" />
             <div className="font-bold text-zinc-200">Form Submitted Successfully</div>
-            <div className="text-[8px] text-zinc-500">June 23, 2026</div>
+            <div className="text-[10px] text-zinc-500">June 23, 2026</div>
           </div>
           <div className="relative">
             <span className="absolute -left-[21px] top-0.5 h-2 w-2 rounded-full bg-purple-500 border border-purple-400 animate-ping" />
             <span className="absolute -left-[21px] top-0.5 h-2 w-2 rounded-full bg-purple-500 border border-purple-400" />
             <div className="font-bold text-zinc-200">Documents Under Verification</div>
-            <div className="text-[8px] text-zinc-500">Processing logs...</div>
+            <div className="text-[10px] text-zinc-500">Processing logs...</div>
           </div>
         </div>
       </div>
@@ -281,23 +281,23 @@ export default function ResetPasswordPage() {
         <div className="flex items-center gap-3 select-none">
           <div className="h-14 w-14 flex items-center justify-center overflow-hidden">
             <Image
-              src="/logoAnshapps.png"
-              alt="Ansh Apps Logo"
+              src="/rasim-labs-logo.svg"
+              alt="Rasim Labs Logo"
               width={52}
               height={52}
-              className="h-12 w-12 object-contain"
+              className="h-12 w-12 object-contain invert"
               priority
             />
           </div>
           <span className="font-black text-2xl tracking-tight text-white">
-            ANSH Forms
+            Forms
           </span>
         </div>
 
         {/* Carousel Content Area */}
         <div className="space-y-8 my-auto relative z-10 max-w-sm">
           <div className="space-y-3.5">
-            <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[9px] font-black tracking-widest uppercase inline-block">
+            <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[10.5px] font-black tracking-widest uppercase inline-block">
               {CAROUSEL_SLIDES[activeSlide].badge}
             </span>
             <h1 className="text-3xl font-black tracking-tight leading-tight text-white min-h-[72px] flex items-start gap-2.5">
@@ -341,8 +341,8 @@ export default function ResetPasswordPage() {
           <div className="flex items-center gap-2">
             <div className="h-10 w-10 flex items-center justify-center overflow-hidden">
               <Image
-                src="/logoAnshapps.png"
-                alt="Ansh Apps Logo"
+                src="/rasim-labs-logo.svg"
+                alt="Rasim Labs Logo"
                 width={36}
                 height={36}
                 className="h-8.5 w-8.5 object-contain"
@@ -350,7 +350,7 @@ export default function ResetPasswordPage() {
               />
             </div>
             <span className="font-black text-xl tracking-tight text-zinc-900 select-none">
-              ANSH Forms
+              Forms
             </span>
           </div>
         </div>
@@ -427,7 +427,7 @@ export default function ResetPasswordPage() {
                 
                 {/* 1. New Password field */}
                 <div className="space-y-1">
-                  <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                  <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                     New Password
                   </label>
                   <div className="relative">
@@ -452,7 +452,7 @@ export default function ResetPasswordPage() {
 
                 {/* 2. Confirm Password field */}
                 <div className="space-y-1">
-                  <label className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block">
+                  <label className="text-[10.5px] font-black text-zinc-500 uppercase tracking-widest block">
                     Confirm Password
                   </label>
                   <div className="relative">
@@ -478,7 +478,7 @@ export default function ResetPasswordPage() {
                 {/* 3. Password Criteria indicators */}
                 {password.length > 0 && (
                   <div className="p-3 bg-zinc-50 rounded-xl border border-zinc-150 space-y-1.5 animate-fadeInDown">
-                    <div className="text-[8px] font-black text-zinc-450 uppercase tracking-wider">
+                    <div className="text-[10px] font-black text-zinc-450 uppercase tracking-wider">
                       Password Strength Requirements:
                     </div>
                     

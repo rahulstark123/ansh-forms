@@ -65,7 +65,7 @@ function ScaleInput({
         ))}
       </div>
       {(field.scaleMinLabel || field.scaleMaxLabel) && (
-        <div className="flex justify-between text-[9px] font-bold text-slate-400 uppercase tracking-wider">
+        <div className="flex justify-between text-[10.5px] font-bold text-slate-400 uppercase tracking-wider">
           <span>{field.scaleMinLabel || min}</span>
           <span>{field.scaleMaxLabel || max}</span>
         </div>
@@ -239,7 +239,7 @@ export function FormFieldInput({
                 </button>
               </div>
               {fileUploadNote && (
-                <p className="text-[9px] font-semibold text-slate-400">{fileUploadNote}</p>
+                <p className="text-[10.5px] font-semibold text-slate-400">{fileUploadNote}</p>
               )}
             </div>
           ) : (

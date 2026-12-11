@@ -708,7 +708,7 @@ export default function FormsPage() {
                   <div className="flex justify-between items-center select-none gap-2 min-w-0">
                     <div className="flex gap-1.5 items-center shrink-0">
                       <span className={cn(
-                        "px-2.5 py-1 rounded text-[9px] font-black uppercase border tracking-wider",
+                        "px-2.5 py-1 rounded text-[10.5px] font-black uppercase border tracking-wider",
                         isArchived
                           ? "bg-slate-500/10 text-slate-500 border-slate-500/20"
                           : form.isPublished
@@ -717,7 +717,7 @@ export default function FormsPage() {
                       )}>
                         {isArchived ? "Archived" : form.isPublished ? "Published" : "Draft"}
                       </span>
-                      <span className="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border border-border/50 px-2 py-0.5 rounded text-[8px] font-black uppercase tracking-wider">
+                      <span className="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border border-border/50 px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-wider">
                         {form.category || "General"}
                       </span>
                     </div>
@@ -745,15 +745,15 @@ export default function FormsPage() {
                   {/* Core Metrics */}
                   <div className="grid grid-cols-3 gap-2 bg-slate-50/50 dark:bg-slate-900/30 p-3.5 rounded-xl border border-border/40 text-center font-mono">
                     <div>
-                      <span className="text-[9px] font-black uppercase text-slate-450 dark:text-slate-500 block tracking-wider">Views</span>
+                      <span className="text-[10.5px] font-black uppercase text-slate-450 dark:text-slate-500 block tracking-wider">Views</span>
                       <span className="text-sm font-black text-slate-850 dark:text-zinc-200">{form.views}</span>
                     </div>
                     <div>
-                      <span className="text-[9px] font-black uppercase text-slate-450 dark:text-slate-500 block tracking-wider">Responses</span>
+                      <span className="text-[10.5px] font-black uppercase text-slate-450 dark:text-slate-500 block tracking-wider">Responses</span>
                       <span className="text-sm font-black text-slate-850 dark:text-zinc-200">{form._count.submissions}</span>
                     </div>
                     <div>
-                      <span className="text-[9px] font-black uppercase text-slate-450 dark:text-slate-500 block tracking-wider">Conv</span>
+                      <span className="text-[10.5px] font-black uppercase text-slate-450 dark:text-slate-500 block tracking-wider">Conv</span>
                       <span className="text-sm font-black text-slate-850 dark:text-zinc-200">{conv}</span>
                     </div>
                   </div>
@@ -811,7 +811,7 @@ export default function FormsPage() {
 
                     {/* Category */}
                     <td className="px-5 py-3.5">
-                      <span className="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border border-border/50 px-2 py-0.5 rounded text-[9px] font-black uppercase tracking-wider">
+                      <span className="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border border-border/50 px-2 py-0.5 rounded text-[10.5px] font-black uppercase tracking-wider">
                         {form.category || "General"}
                       </span>
                     </td>
@@ -819,7 +819,7 @@ export default function FormsPage() {
                     {/* Status */}
                     <td className="px-5 py-3.5">
                       <span className={cn(
-                        "px-2.5 py-0.5 rounded text-[9px] font-black uppercase border tracking-wider",
+                        "px-2.5 py-0.5 rounded text-[10.5px] font-black uppercase border tracking-wider",
                         isArchived
                           ? "bg-slate-500/10 text-slate-500 border-slate-500/20"
                           : form.isPublished
@@ -982,7 +982,7 @@ export default function FormsPage() {
                             <div className="text-sm font-extrabold text-slate-800 dark:text-zinc-100 flex items-center justify-between gap-2">
                               <span className="truncate">{item.title}</span>
                               <span className={cn(
-                                "text-[9px] font-black px-2 py-0.5 rounded uppercase border tracking-wider shrink-0",
+                                "text-[10.5px] font-black px-2 py-0.5 rounded uppercase border tracking-wider shrink-0",
                                 item.settings.brandColor === "emerald" && "text-emerald-500 bg-emerald-500/10 border-emerald-500/20",
                                 item.settings.brandColor === "purple" && "text-purple-500 bg-purple-500/10 border-purple-500/20",
                                 item.settings.brandColor === "amber" && "text-amber-500 bg-amber-500/10 border-amber-500/20",

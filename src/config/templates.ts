@@ -552,7 +552,7 @@ export const FORM_TEMPLATES: FormTemplate[] = [
     landingPage: {
       enabled: true,
       heroTitle: "Schedule a Live Demo",
-      heroSubtitle: "See how ANSH Forms can help automate your data pipelines and increase conversion rates by 40%.",
+      heroSubtitle: "See how Forms can help automate your data pipelines and increase conversion rates by 40%.",
       faqs: [
         { question: "How long is the demo?", answer: "Our standard tour takes 15 minutes, followed by a Q&A session." }
       ],
@@ -602,7 +602,7 @@ export const FORM_TEMPLATES: FormTemplate[] = [
     ],
     landingPage: {
       enabled: true,
-      heroTitle: "Partner with ANSH Forms",
+      heroTitle: "Partner with Forms",
       heroSubtitle: "Earn up to 30% recurring commission on client sales referrals.",
       faqs: [
         { question: "When are commissions paid?", answer: "Commissions are paid monthly on the 10th via bank transfer." }
@@ -654,7 +654,7 @@ export const FORM_TEMPLATES: FormTemplate[] = [
     landingPage: {
       enabled: true,
       heroTitle: "Win a Free Pro Subscription",
-      heroSubtitle: "Enter our weekly giveaway sweepstakes to win one full year of ANSH Forms Pro.",
+      heroSubtitle: "Enter our weekly giveaway sweepstakes to win one full year of Forms Pro.",
       faqs: [
         { question: "How are winners notified?", answer: "Winners are emailed directly and announced on Twitter." }
       ],

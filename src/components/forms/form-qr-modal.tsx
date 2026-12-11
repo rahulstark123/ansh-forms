@@ -121,7 +121,7 @@ export function FormQrModal({ open, onClose, formTitle, slug }: FormQrModalProps
           </div>
 
           <div className="mt-5 space-y-2">
-            <label className="text-[9px] font-black uppercase text-slate-400 tracking-wider block">
+            <label className="text-[10.5px] font-black uppercase text-slate-400 tracking-wider block">
               Public form link
             </label>
             <div className="flex gap-2">

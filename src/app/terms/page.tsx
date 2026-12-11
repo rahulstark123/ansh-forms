@@ -6,7 +6,7 @@ import { MsmeBadge } from "@/components/shared/msme-badge";
 
 export const metadata = buildSiteMetadata({
   title: "Terms & Conditions",
-  description: "Terms and Conditions governing the use of ANSH Forms.",
+  description: "Terms and Conditions governing the use of Forms.",
   path: "/terms",
 });
 
@@ -30,7 +30,7 @@ export default function TermsPage() {
           className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider text-zinc-400 hover:text-white transition-colors duration-200 mb-10 group w-fit"
         >
           <ArrowLeft className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-1" />
-          <span>Back to ANSH Forms</span>
+          <span>Back to Forms</span>
         </Link>
 
         {/* Header Block */}
@@ -48,8 +48,8 @@ export default function TermsPage() {
             </p>
           </div>
           <div className="flex items-center gap-2 px-4 py-2 rounded-2xl bg-white/[0.02] border border-white/5 w-fit">
-            <Image src="/logoAnshapps.png" alt="ANSH Logo" width={20} height={20} className="h-5 w-5 object-contain" />
-            <span className="text-xs font-black uppercase tracking-wider text-zinc-300">ANSH Forms</span>
+            <Image src="/rasim-labs-logo.svg" alt="Rasim Labs Logo" width={20} height={20} className="h-5 w-5 object-contain" />
+            <span className="text-xs font-black uppercase tracking-wider text-zinc-300">Forms</span>
           </div>
         </div>
 
@@ -64,7 +64,7 @@ export default function TermsPage() {
             </h2>
             <div className="text-zinc-300 text-sm leading-relaxed pl-4 space-y-3 font-medium">
               <p>
-                These Terms &amp; Conditions govern your access to and use of ANSH Forms, our digital form builder, response canvases, custom stylesheet configurators, real-time analytics dashboards, and other related software services (collectively, &quot;ANSH Forms&quot;).
+                These Terms &amp; Conditions govern your access to and use of Forms, our digital form builder, response canvases, custom stylesheet configurators, real-time analytics dashboards, and other related software services (collectively, &quot;Forms&quot;).
               </p>
               <p>
                 By creating a corporate workspace, logging into the application, or designing forms on the platform, you agree to be bound by these terms. If you do not agree to all provisions, you must immediately terminate use of the service.
@@ -80,7 +80,7 @@ export default function TermsPage() {
             </h2>
             <div className="text-zinc-300 text-sm leading-relaxed pl-4 space-y-3 font-medium">
               <p>
-                ANSH Forms is a digital workspace platform for individuals and teams to build, style, publish, and analyze custom web forms. Features include visual drag-and-build canvases, AI drafting assistants, custom branding toolsets, unique share links, downloadable QR codes, and integrated respondent analytics dashboards.
+                Forms is a digital workspace platform for individuals and teams to build, style, publish, and analyze custom web forms. Features include visual drag-and-build canvases, AI drafting assistants, custom branding toolsets, unique share links, downloadable QR codes, and integrated respondent analytics dashboards.
               </p>
               <p>
                 We reserve the right to alter, update, or discontinue specific product modules, tier limits, or database capabilities at any time. We will endeavor to notify workspace owners in advance of any material deprecations.
@@ -147,7 +147,7 @@ export default function TermsPage() {
                 Strict No-Refund Rule:
               </p>
               <p>
-                All billing transactions on ANSH Forms are final. We do not provide refunds, credits, or prorated adjustments for user-initiated cancellations, workspace downsizing, account deletions, or unused months in an active annual plan.
+                All billing transactions on Forms are final. We do not provide refunds, credits, or prorated adjustments for user-initiated cancellations, workspace downsizing, account deletions, or unused months in an active annual plan.
               </p>
             </div>
           </section>
@@ -160,7 +160,7 @@ export default function TermsPage() {
             </h2>
             <div className="text-zinc-300 text-sm leading-relaxed pl-4 space-y-3 font-medium">
               <p>
-                You agree not to utilize ANSH Forms to design, distribute, or capture responses containing illegal or abusive contents. Prohibited uses include, but are not limited to:
+                You agree not to utilize Forms to design, distribute, or capture responses containing illegal or abusive contents. Prohibited uses include, but are not limited to:
               </p>
               <ul className="list-disc pl-5 space-y-2 text-zinc-400 mt-2">
                 <li>Forms designed to trick users into submitting credit card pins, passwords, or government IDs (phishing).</li>
@@ -199,7 +199,7 @@ export default function TermsPage() {
             </h2>
             <div className="text-zinc-300 text-sm leading-relaxed pl-4 space-y-3 font-medium">
               <p>
-                While we aim to maintain high availability for your published forms, we do not guarantee uninterrupted access. The service may be temporarily unavailable for scheduled database updates, infrastructure scaling, or emergency repairs. ANSH Forms is provided on an &quot;AS IS&quot; and &quot;AS AVAILABLE&quot; basis.
+                While we aim to maintain high availability for your published forms, we do not guarantee uninterrupted access. The service may be temporarily unavailable for scheduled database updates, infrastructure scaling, or emergency repairs. Forms is provided on an &quot;AS IS&quot; and &quot;AS AVAILABLE&quot; basis.
               </p>
             </div>
           </section>
@@ -212,7 +212,7 @@ export default function TermsPage() {
             </h2>
             <div className="text-zinc-300 text-sm leading-relaxed pl-4 space-y-3 font-medium">
               <p>
-                To the maximum extent permitted by law, ANSH Forms, its affiliates, and its developers will not be liable for any indirect, loss of profits, data corruption, or business interruption damages. Our total liability for any legal claims arising under this agreement is strictly capped at the fees paid by you to ANSH Forms during the three (3) months preceding the incident.
+                To the maximum extent permitted by law, Forms, its affiliates, and its developers will not be liable for any indirect, loss of profits, data corruption, or business interruption damages. Our total liability for any legal claims arising under this agreement is strictly capped at the fees paid by you to Forms during the three (3) months preceding the incident.
               </p>
             </div>
           </section>
@@ -253,7 +253,7 @@ export default function TermsPage() {
         <div className="mt-12 flex flex-col items-center gap-4 select-none">
           <MsmeBadge />
           <p className="text-center text-[10px] text-zinc-600">
-            &copy; 2026 ANSH Forms. Hosted securely within the ANSH Apps Ecosystem.
+            &copy; 2026 Forms. An initiative by Rasim Labs.
           </p>
         </div>
 

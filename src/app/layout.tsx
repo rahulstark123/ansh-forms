@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { Instrument_Sans, JetBrains_Mono } from "next/font/google";
 import { AppProviders } from "@/components/providers";
 import { LayoutWrapper } from "@/components/layout/layout-wrapper";
 import { buildSiteMetadata } from "@/lib/seo";
 import "./globals.css";
 
-const sans = Plus_Jakarta_Sans({
+const sans = Instrument_Sans({
   variable: "--font-sans",
   subsets: ["latin"],
+  display: "swap",
 });
 
 const mono = JetBrains_Mono({

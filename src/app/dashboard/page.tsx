@@ -338,10 +338,10 @@ export default function DashboardPage() {
         {loading
           ? Array.from({ length: 4 }).map((_, idx) => <StatCardSkeleton key={idx} />)
           : [
-              { label: "Total Forms", val: stats.totalForms, unit: "Forms", color: "text-primary", icon: FileText },
-              { label: "Total Views", val: stats.totalViews, unit: "Views", color: "text-sky-500", icon: Eye },
-              { label: "Total Responses", val: stats.totalResponses, unit: "Submissions", color: "text-emerald-500", icon: Inbox },
-              { label: "Conversion Rate", val: stats.avgConversion, unit: "Conversion", color: "text-amber-500", icon: Percent },
+              { label: "Total Forms", val: stats.totalForms, unit: "Forms", color: "text-foreground", icon: FileText },
+              { label: "Total Views", val: stats.totalViews, unit: "Views", color: "text-foreground", icon: Eye },
+              { label: "Total Responses", val: stats.totalResponses, unit: "Submissions", color: "text-foreground", icon: Inbox },
+              { label: "Conversion Rate", val: stats.avgConversion, unit: "Conversion", color: "text-foreground", icon: Percent },
             ].map((item, idx) => {
               const Icon = item.icon;
               return (
@@ -380,7 +380,7 @@ export default function DashboardPage() {
             className="crm-card p-4 text-left bg-card hover:bg-slate-50 dark:hover:bg-slate-900 border-border cursor-pointer flex items-center justify-between group"
           >
             <div className="flex items-center gap-3">
-              <div className="h-10 w-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+              <div className="h-10 w-10 rounded-xl bg-zinc-100 text-zinc-900 dark:bg-white/[0.06] dark:text-zinc-100 flex items-center justify-center">
                 <Plus className="h-5 w-5" />
               </div>
               <div>
@@ -388,7 +388,7 @@ export default function DashboardPage() {
                 <span className="text-[10px] text-slate-400 font-semibold block mt-0.5">Build a blank or template form</span>
               </div>
             </div>
-            <ChevronRight className="h-4 w-4 text-slate-400 group-hover:text-primary transition-colors" />
+            <ChevronRight className="h-4 w-4 text-slate-400 group-hover:text-foreground transition-colors" />
           </button>
 
           <button
@@ -396,7 +396,7 @@ export default function DashboardPage() {
             className="crm-card p-4 text-left bg-card hover:bg-slate-50 dark:hover:bg-slate-900 border-border cursor-pointer flex items-center justify-between group"
           >
             <div className="flex items-center gap-3">
-              <div className="h-10 w-10 rounded-xl bg-sky-500/10 text-sky-500 flex items-center justify-center">
+              <div className="h-10 w-10 rounded-xl bg-zinc-100 text-zinc-900 dark:bg-white/[0.06] dark:text-zinc-100 flex items-center justify-center">
                 <Layers className="h-5 w-5" />
               </div>
               <div>
@@ -404,7 +404,7 @@ export default function DashboardPage() {
                 <span className="text-[10px] text-slate-400 font-semibold block mt-0.5">Choose from 32 pre-built layouts</span>
               </div>
             </div>
-            <ChevronRight className="h-4 w-4 text-slate-400 group-hover:text-sky-500 transition-colors" />
+            <ChevronRight className="h-4 w-4 text-slate-400 group-hover:text-foreground transition-colors" />
           </button>
 
           <button
@@ -412,7 +412,7 @@ export default function DashboardPage() {
             className="crm-card p-4 text-left bg-card hover:bg-slate-50 dark:hover:bg-slate-900 border-border cursor-pointer flex items-center justify-between group"
           >
             <div className="flex items-center gap-3">
-              <div className="h-10 w-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center">
+              <div className="h-10 w-10 rounded-xl bg-zinc-100 text-zinc-900 dark:bg-white/[0.06] dark:text-zinc-100 flex items-center justify-center">
                 <Inbox className="h-5 w-5" />
               </div>
               <div>
@@ -420,7 +420,7 @@ export default function DashboardPage() {
                 <span className="text-[10px] text-slate-400 font-semibold block mt-0.5">Check database records</span>
               </div>
             </div>
-            <ChevronRight className="h-4 w-4 text-slate-400 group-hover:text-emerald-500 transition-colors" />
+            <ChevronRight className="h-4 w-4 text-slate-400 group-hover:text-foreground transition-colors" />
           </button>
         </div>
       </div>
@@ -699,7 +699,7 @@ export default function DashboardPage() {
                             <div className="text-xs font-bold text-slate-800 dark:text-zinc-150 flex items-center justify-between gap-2">
                               <span className="truncate">{item.title}</span>
                               <span className={cn(
-                                "text-[8px] font-black px-1.5 py-0.5 rounded uppercase border tracking-wider shrink-0",
+                                "text-[10px] font-black px-1.5 py-0.5 rounded uppercase border tracking-wider shrink-0",
                                 item.settings.brandColor === "emerald" && "text-emerald-500 bg-emerald-500/10 border-emerald-500/20",
                                 item.settings.brandColor === "purple" && "text-purple-500 bg-purple-500/10 border-purple-500/20",
                                 item.settings.brandColor === "amber" && "text-amber-500 bg-amber-500/10 border-amber-500/20",
@@ -712,7 +712,7 @@ export default function DashboardPage() {
                               {item.description}
                             </p>
                           </div>
-                          <div className="text-[9px] text-slate-405 font-bold uppercase tracking-wider mt-4">
+                          <div className="text-[10.5px] text-slate-405 font-bold uppercase tracking-wider mt-4">
                             Includes: {item.fields.length} questions
                           </div>
                         </div>

@@ -2,12 +2,17 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { LayoutDashboard, FileText, BarChart3, Settings, CreditCard, Layers, ChevronLeft, ChevronRight, Palette, Sun, Moon, Check, X, LifeBuoy, LayoutGrid, ExternalLink, ChevronUp, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useUIStore } from "@/stores/ui-store";
 import { useShouldForceSidebarCollapsed } from "@/hooks/use-responsive-shell";
+import { BrandLockup, RasimLabsCredit, RasimMark } from "@/components/brand/brand-mark";
+
+/** Hidden while the workspace apps menu is off. Flip to true to show the ANSH ecosystem switcher again. */
+const SHOW_WORKSPACE_APPS = false;
+/** Hides the Personalization button and its accent drawer. */
+const SHOW_PERSONALIZATION = false;
 
 const ECOSYSTEM_APPS = [
   {
@@ -56,7 +61,7 @@ const ECOSYSTEM_APPS = [
     isLive: true,
   },
   {
-    name: "ANSH Forms",
+    name: "Forms",
     tagline: "Smart form builder",
     status: "HERE",
     badgeClass: "bg-emerald-500/10 text-emerald-500 border-emerald-500/20 dark:bg-emerald-500/5",
@@ -168,20 +173,10 @@ export function MainSidebar() {
     )}>
       {/* Header Logo */}
       <div className="flex h-16 items-center gap-2 px-4 border-b border-border/50">
-        <div className="h-12 w-12 flex items-center justify-center shrink-0 overflow-hidden">
-          <Image
-            src="/logoAnshapps.png"
-            alt="Ansh Apps Logo"
-            width={44}
-            height={44}
-            className="h-11 w-11 object-contain"
-            priority
-          />
-        </div>
-        {!isCollapsed && (
-          <span className="font-extrabold tracking-tight uppercase text-sm text-foreground animate-fadeIn">
-            Ansh Forms
-          </span>
+        {isCollapsed ? (
+          <RasimMark size={36} />
+        ) : (
+          <BrandLockup size={40} productName="Forms" className="min-w-0 animate-fadeIn" />
         )}
       </div>
 
@@ -199,12 +194,13 @@ export function MainSidebar() {
               key={item.label}
               href={item.href}
               className={cn(
-                "group flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold transition-all",
+                "group relative flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold transition-colors",
                 isActive
-                  ? "bg-primary text-primary-foreground shadow-md shadow-primary/20 scale-[1.02]"
+                  ? "bg-primary/10 text-primary dark:bg-white/[0.08]"
                   : "text-slate-500 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800/80"
               )}
             >
+              {isActive && <span className="absolute left-0 top-1/2 h-5 w-[3px] -translate-y-1/2 rounded-full bg-primary" />}
               <Icon className="h-5 w-5 shrink-0 transition-transform group-hover:scale-110" />
               {!isCollapsed && <span className="animate-fadeIn">{item.label}</span>}
             </Link>
@@ -214,8 +210,8 @@ export function MainSidebar() {
 
       {/* Footer Controls */}
       <div className="p-3 border-t border-border/50 relative">
-        {/* ANSH Apps Popover Menu */}
-        {showAppsMenu && (
+        {/* Workspace apps popover menu (hidden while SHOW_WORKSPACE_APPS is off) */}
+        {SHOW_WORKSPACE_APPS && showAppsMenu && (
           <>
             <div 
               onClick={() => setShowAppsMenu(false)}
@@ -255,7 +251,7 @@ export function MainSidebar() {
                         </div>
                       </div>
                       <span className={cn(
-                        "text-[9px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded border shrink-0", 
+                        "text-[10.5px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded border shrink-0", 
                         app.badgeClass
                       )}>
                         {app.status}
@@ -296,8 +292,8 @@ export function MainSidebar() {
           </>
         )}
 
-        {/* ANSH Apps Button */}
-        <button
+        {/* Workspace apps button (hidden while SHOW_WORKSPACE_APPS is off) */}
+        {SHOW_WORKSPACE_APPS && <button
           onClick={() => {
             setShowAppsMenu(!showAppsMenu);
             setShowThemePanel(false);
@@ -311,14 +307,16 @@ export function MainSidebar() {
         >
           <div className="flex gap-2 items-center">
             <LayoutGrid className="h-5 w-5 shrink-0" />
-            {!isCollapsed && <span className="animate-fadeIn">ANSH Apps</span>}
+            {!isCollapsed && <span className="animate-fadeIn">Rasim Labs</span>}
           </div>
           {!isCollapsed && (
             showAppsMenu ? <ChevronDown className="h-4 w-4 text-slate-450 dark:text-slate-500 shrink-0" /> : <ChevronUp className="h-4 w-4 text-slate-450 dark:text-slate-500 shrink-0" />
           )}
-        </button>
+        </button>}
 
-        {/* Personalization Button */}
+        {!isCollapsed && <RasimLabsCredit className="mb-1 w-full" />}
+
+        {SHOW_PERSONALIZATION && (
         <button
           onClick={() => {
             setShowThemePanel(!showThemePanel);
@@ -334,6 +332,7 @@ export function MainSidebar() {
           <Palette className="h-5 w-5 shrink-0" />
           {!isCollapsed && <span className="animate-fadeIn">Personalization</span>}
         </button>
+        )}
 
         {/* Collapse Button */}
         <button
@@ -415,7 +414,7 @@ export function MainSidebar() {
                       </div>
                       <div>
                         <span className="text-xs font-black block text-slate-800 dark:text-zinc-200">Light</span>
-                        <span className="text-[9px] text-slate-400 font-semibold block leading-tight mt-0.5">
+                        <span className="text-[10.5px] text-slate-400 font-semibold block leading-tight mt-0.5">
                           Bright workspace for daytime
                         </span>
                       </div>
@@ -446,7 +445,7 @@ export function MainSidebar() {
                       </div>
                       <div>
                         <span className="text-xs font-black block text-slate-800 dark:text-zinc-200">Dark</span>
-                        <span className="text-[9px] text-slate-400 font-semibold block leading-tight mt-0.5">
+                        <span className="text-[10.5px] text-slate-400 font-semibold block leading-tight mt-0.5">
                           Reduced glare for low light
                         </span>
                       </div>
@@ -482,7 +481,7 @@ export function MainSidebar() {
                             <span className={cn("h-5.5 w-5.5 rounded-full border border-white/20 shadow-sm shrink-0", acc.bgClass)} />
                             <div>
                               <span className="text-xs font-black block text-slate-800 dark:text-zinc-200">{acc.name}</span>
-                              <span className="text-[9px] text-slate-400 font-semibold block leading-tight mt-0.5">
+                              <span className="text-[10.5px] text-slate-400 font-semibold block leading-tight mt-0.5">
                                 {acc.description}
                               </span>
                             </div>
@@ -500,7 +499,7 @@ export function MainSidebar() {
               </div>
 
               {/* Footer */}
-              <div className="pt-4 border-t border-border flex items-center justify-center text-[9px] font-black text-slate-400 dark:text-zinc-500 uppercase tracking-widest bg-slate-50/50 dark:bg-slate-900/40 -mx-6 -mb-6 p-4 rounded-b-none">
+              <div className="pt-4 border-t border-border flex items-center justify-center text-[10.5px] font-black text-slate-400 dark:text-zinc-500 uppercase tracking-widest bg-slate-50/50 dark:bg-slate-900/40 -mx-6 -mb-6 p-4 rounded-b-none">
                 System Synced · Auto-Save Enabled
               </div>
             </div>

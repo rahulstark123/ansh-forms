@@ -40,12 +40,9 @@ export function LayoutWrapper({ children }: { children: React.ReactNode }) {
     }
     root.classList.remove("light", "dark");
     root.classList.add(theme);
-    if (user?.accent) {
-      root.setAttribute("data-accent", user.accent);
-    } else {
-      root.removeAttribute("data-accent");
-    }
-  }, [theme, user?.accent, isLandingRoute]);
+    // Accent is fixed to the default monochrome theme; saved per-user accents are not applied.
+    root.removeAttribute("data-accent");
+  }, [theme, isLandingRoute]);
 
   // Public and Auth routes that don't need the dashboard sidebar shell
   const isFormBuilderRoute = /^\/forms\/[^/]+\/edit$/.test(pathname ?? "");

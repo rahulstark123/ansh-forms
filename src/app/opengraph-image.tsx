@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { SITE_NAME, DEFAULT_TITLE, DEFAULT_DESCRIPTION } from "@/lib/site";
 
 export const runtime = "edge";
-export const alt = "ANSH Forms";
+export const alt = "Forms";
 export const size = {
   width: 1200,
   height: 630,
@@ -58,7 +58,7 @@ export default async function Image() {
               letterSpacing: "0.15em",
             }}
           >
-            ANSH FORMS
+            FORMS
           </span>
         </div>
 
@@ -101,7 +101,7 @@ export default async function Image() {
             letterSpacing: "0.2em",
           }}
         >
-          BY ANSH APPS • BUILT FOR BHARAT, READY FOR THE WORLD
+          AN INITIATIVE BY RASIM LABS • SOFTWARE THAT EASES YOUR EVERYDAY WORK
         </div>
       </div>
     ),

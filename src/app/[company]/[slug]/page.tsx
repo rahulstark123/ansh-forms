@@ -309,7 +309,7 @@ export default function PublicFormPage() {
       {form.landingPage.enabled && !submitted && (
         <section className="min-h-[70vh] flex flex-col justify-center px-6 md:px-16 lg:px-24 bg-gradient-to-b from-primary/10 to-transparent relative pt-20">
           <div className="max-w-2xl space-y-4">
-            <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[9px] font-black tracking-widest uppercase inline-block">
+            <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[10.5px] font-black tracking-widest uppercase inline-block">
               Registration Portal
             </span>
             <h1 className="text-3xl md:text-5xl font-black tracking-tight leading-tight text-slate-800">
@@ -387,9 +387,9 @@ export default function PublicFormPage() {
                 {/* Application tracking card — only when approval workflow is enabled */}
                 {trackingId && form.settings.requiresApproval === true && (
                   <div className="p-4 bg-slate-50 border border-border/80 rounded-2xl max-w-xs mx-auto space-y-2">
-                    <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest block">Your Tracking ID</span>
+                    <span className="text-[10.5px] font-black text-slate-400 uppercase tracking-widest block">Your Tracking ID</span>
                     <div className="text-base font-mono font-black text-slate-800 tracking-tight">{trackingId}</div>
-                    <span className="text-[8px] font-semibold text-slate-400 leading-normal block">
+                    <span className="text-[10px] font-semibold text-slate-400 leading-normal block">
                       Save this tracking ID. You can enter it on the Status Tracker to monitor timeline progress.
                     </span>
                     <button
@@ -489,7 +489,7 @@ export default function PublicFormPage() {
               )}
             </div>
             <p className="text-[10px] text-slate-600 font-bold">
-              © 2026 ANSH Forms. Hosted securely within the ANSH Apps Ecosystem.
+              © 2026 Forms. An initiative by Rasim Labs.
             </p>
           </div>
         </footer>

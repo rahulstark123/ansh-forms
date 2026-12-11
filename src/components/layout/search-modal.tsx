@@ -236,12 +236,12 @@ export function SearchModal() {
         <div className="p-4 px-6 border-t border-border bg-slate-50/20 dark:bg-slate-900/10 text-xs font-semibold text-slate-500 flex justify-between items-center select-none">
           <div className="flex items-center gap-3">
             <span className="flex items-center gap-1.5">
-              <kbd className="px-1.5 py-0.5 bg-card border border-border rounded shadow-sm text-[9px] font-mono">↑</kbd>
-              <kbd className="px-1.5 py-0.5 bg-card border border-border rounded shadow-sm text-[9px] font-mono">↓</kbd>
+              <kbd className="px-1.5 py-0.5 bg-card border border-border rounded shadow-sm text-[10.5px] font-mono">↑</kbd>
+              <kbd className="px-1.5 py-0.5 bg-card border border-border rounded shadow-sm text-[10.5px] font-mono">↓</kbd>
               <span className="text-[10px] text-slate-450 font-bold uppercase tracking-wider">navigate</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <kbd className="px-1.5 py-0.5 bg-card border border-border rounded shadow-sm text-[9px] font-mono">↵</kbd>
+              <kbd className="px-1.5 py-0.5 bg-card border border-border rounded shadow-sm text-[10.5px] font-mono">↵</kbd>
               <span className="text-[10px] text-slate-455 font-bold uppercase tracking-wider">open</span>
             </span>
           </div>

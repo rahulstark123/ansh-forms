@@ -81,7 +81,7 @@ export default function FormViewPage() {
             headerTitle: data.form.title,
             headerSubtitle: data.form.description || "Complete the form below.",
             footerEnabled: true,
-            footerText: "Powered by ANSH Forms",
+            footerText: "Powered by Forms",
             canvasBackground: "gradient",
             ...(typeof data.form.settings === "string" ? JSON.parse(data.form.settings) : data.form.settings)
           }
@@ -129,7 +129,7 @@ export default function FormViewPage() {
   const footerEnabled = form.settings?.footerEnabled ?? true;
   const headerTitle = form.settings?.headerTitle || form.title || "Untitled Form";
   const headerSubtitle = form.settings?.headerSubtitle || form.description || "Please fill in the details below.";
-  const footerText = form.settings?.footerText || "Powered by ANSH Forms";
+  const footerText = form.settings?.footerText || "Powered by Forms";
 
   return (
     <div className="form-builder flex h-full min-h-0 flex-col">
@@ -150,11 +150,11 @@ export default function FormViewPage() {
               <h1 className="truncate text-sm font-black text-slate-800 dark:text-zinc-100 tracking-tight">
                 {form.title}
               </h1>
-              <span className="shrink-0 rounded-full border border-sky-500/20 bg-sky-500/10 px-2 py-0.5 text-[8px] font-black uppercase text-sky-500">
+              <span className="shrink-0 rounded-full border border-sky-500/20 bg-sky-500/10 px-2 py-0.5 text-[10px] font-black uppercase text-sky-500">
                 View Only
               </span>
               <span className={cn(
-                "shrink-0 rounded-full border px-2 py-0.5 text-[8px] font-black uppercase",
+                "shrink-0 rounded-full border px-2 py-0.5 text-[10px] font-black uppercase",
                 form.isPublished
                   ? "bg-emerald-500/10 text-emerald-500 border-emerald-500/20"
                   : "bg-slate-500/10 text-slate-500 border-slate-500/20"
@@ -261,16 +261,16 @@ export default function FormViewPage() {
                         {/* Field header */}
                         <div className="flex items-center gap-2 mb-2 select-none">
                           <Icon className="h-4 w-4 text-slate-400 dark:text-zinc-400" />
-                          <span className="builder-field-meta text-[9px] font-black uppercase text-slate-400 font-mono tracking-wider">
+                          <span className="builder-field-meta text-[10.5px] font-black uppercase text-slate-400 font-mono tracking-wider">
                             {field.type} Field
                           </span>
                           {field.required && (
-                            <span className="text-[9px] font-black text-rose-500 dark:text-rose-400 uppercase tracking-wider">
+                            <span className="text-[10.5px] font-black text-rose-500 dark:text-rose-400 uppercase tracking-wider">
                               * Required
                             </span>
                           )}
                           {/* Read-only indicator badge */}
-                          <span className="ml-auto text-[8px] font-black uppercase tracking-wider text-sky-500/70 border border-sky-500/20 bg-sky-500/5 px-1.5 py-0.5 rounded-full">
+                          <span className="ml-auto text-[10px] font-black uppercase tracking-wider text-sky-500/70 border border-sky-500/20 bg-sky-500/5 px-1.5 py-0.5 rounded-full">
                             Read Only
                           </span>
                         </div>

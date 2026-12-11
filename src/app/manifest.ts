@@ -3,18 +3,18 @@ import { SITE_NAME, DEFAULT_DESCRIPTION } from "@/lib/site";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "ANSH Forms — High-Performance Forms & AI Landing Page Builder",
+    name: "Forms — High-Performance Form Builder & AI Form Generator",
     short_name: SITE_NAME,
     description: DEFAULT_DESCRIPTION,
     start_url: "/",
     display: "standalone",
-    background_color: "#09090b",
-    theme_color: "#8b5cf6",
+    background_color: "#ffffff",
+    theme_color: "#0a0a0a",
     icons: [
       {
-        src: "/anshFavicon.png",
+        src: "/rasim-labs-logo.svg",
         sizes: "any",
-        type: "image/png",
+        type: "image/svg+xml",
       },
     ],
   };

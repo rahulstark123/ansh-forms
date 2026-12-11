@@ -85,8 +85,8 @@ export async function POST(req: Request) {
           ownerName: profile.name,
           ownerEmail: profile.email,
           ownerPhone: profile.phone || "",
-          description: "ANSH Forms Pro Plan Subscription",
-          planLabel: "ANSH Forms Pro Plan",
+          description: "Forms Pro Plan Subscription",
+          planLabel: "Forms Pro Plan",
           qty: 1,
           amountMinor: typeof order.amount === "number" ? order.amount : Math.round(Number(order.amount) * 100), // safety check
           currency: order.currency || "INR",

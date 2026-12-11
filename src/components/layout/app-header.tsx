@@ -88,6 +88,9 @@ export function AppHeader() {
       )}
 
       <header className="h-16 border-b border-border bg-card px-6 flex items-center justify-between select-none relative z-40">
+      <div className="flex min-w-0 items-center gap-6">
+      {/* Top header brand: Forms by Rasim Labs */}
+
       {/* Mock Search Trigger Input mimicking reference UI */}
       <div className="relative w-80 md:w-96 text-left">
         <button
@@ -101,27 +104,16 @@ export function AppHeader() {
             <span>Search pages, forms, settings...</span>
           </div>
           <div className="flex items-center gap-1 shrink-0">
-            <span className="px-1.5 py-0.5 rounded border border-border bg-card text-[9px] font-extrabold uppercase font-mono tracking-wider">Ctrl</span>
-            <span className="px-1.5 py-0.5 rounded border border-border bg-card text-[9px] font-extrabold uppercase font-mono tracking-wider">K</span>
+            <span className="px-1.5 py-0.5 rounded border border-border bg-card text-[10.5px] font-extrabold uppercase font-mono tracking-wider">Ctrl</span>
+            <span className="px-1.5 py-0.5 rounded border border-border bg-card text-[10.5px] font-extrabold uppercase font-mono tracking-wider">K</span>
           </div>
         </button>
       </div>
 
+      </div>
+
       {/* Right Controls */}
       <div className="flex items-center gap-4">
-        {/* ANSH Saathi Tri-color Button */}
-        {user && (
-          <a
-            href="https://saathi.anshapps.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="relative inline-flex items-center justify-center p-[1.5px] rounded-full overflow-hidden bg-gradient-to-r from-[#FF9933] via-slate-200 dark:via-zinc-700 to-[#128807] transition-all hover:scale-105 duration-200 shadow-sm"
-          >
-            <span className="px-4.5 py-1 rounded-full bg-white dark:bg-[#0c0f1d] text-xs font-black text-[#09357a] dark:text-[#5c85d6] transition-colors">
-              ANSH Saathi
-            </span>
-          </a>
-        )}
 
         {/* Pro / Free Plan Badge */}
         {user && (
@@ -162,7 +154,7 @@ export function AppHeader() {
                 <div className="text-xs font-bold text-slate-800 dark:text-zinc-200 truncate leading-tight">
                   {user.name}
                 </div>
-                <div className="text-[9px] text-slate-400 dark:text-slate-500 truncate leading-tight">
+                <div className="text-[10.5px] text-slate-400 dark:text-slate-500 truncate leading-tight">
                   {user.email}
                 </div>
               </div>

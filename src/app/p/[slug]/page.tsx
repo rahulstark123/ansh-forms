@@ -320,7 +320,7 @@ export default function PublicLandingPage() {
             <div className="absolute inset-0 z-0 opacity-10 bg-center bg-cover" style={{ backgroundImage: `url(${lp.settings.coverUrl})` }} />
           )}
           <div className="max-w-2xl space-y-4 relative z-10">
-            <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[9px] font-black tracking-widest uppercase inline-block">
+            <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[10.5px] font-black tracking-widest uppercase inline-block">
               Connected Portal
             </span>
             <h1 className="text-3xl md:text-5xl font-black tracking-tight leading-tight text-slate-800">
@@ -363,9 +363,9 @@ export default function PublicLandingPage() {
 
                 {trackingId && connectedForm?.settings?.requiresApproval === true && (
                   <div className="p-4 bg-slate-50 border border-border/85 rounded-2xl max-w-xs mx-auto space-y-2">
-                    <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest block">Reference ID</span>
+                    <span className="text-[10.5px] font-black text-slate-400 uppercase tracking-widest block">Reference ID</span>
                     <div className="text-base font-mono font-black text-slate-800 tracking-tight">{trackingId}</div>
-                    <span className="text-[8px] font-semibold text-slate-400 leading-normal block">
+                    <span className="text-[10px] font-semibold text-slate-400 leading-normal block">
                       Save this ID. You can enter it on the Status page to check workflow updates.
                     </span>
                     <button
@@ -472,7 +472,7 @@ export default function PublicLandingPage() {
             <div className="flex flex-col items-center gap-3 pt-2">
               <MsmeBadge />
               <p className="text-[10px] text-slate-600 font-bold">
-                © 2026 ANSH Forms. Hosted securely within the ANSH Apps Ecosystem.
+                © 2026 Forms. An initiative by Rasim Labs.
               </p>
             </div>
           </div>

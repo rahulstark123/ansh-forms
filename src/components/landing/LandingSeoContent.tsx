@@ -5,7 +5,7 @@ export default function LandingSeoContent() {
   return (
     <noscript>
       <div style={{ display: "none" }}>
-        <h1>{SITE_NAME} — High-Performance Forms & AI Landing Page Builder</h1>
+        <h1>{SITE_NAME} — High-Performance Form Builder &amp; AI Form Generator</h1>
         <p>{WHAT_FORMS_DOES}</p>
         
         <h2>Core Features of {SITE_NAME}</h2>

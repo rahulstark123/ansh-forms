@@ -24,9 +24,6 @@ export default function PricingPage() {
   const [error, setError] = useState<string | null>(null);
   const [isIndia, setIsIndia] = useState(true);
   const [showConfirmModal, setShowConfirmModal] = useState(false);
-  const [helpedBySaathi, setHelpedBySaathi] = useState(false);
-  const [inputSaathiCode, setInputSaathiCode] = useState("");
-  const [workspaceSaathiCode, setWorkspaceSaathiCode] = useState<string | null>(null);
   const [receiptsModalOpen, setReceiptsModalOpen] = useState(false);
   const [userState, setUserState] = useState<string>("");
 
@@ -48,12 +45,6 @@ export default function PricingPage() {
     if (!user) return;
     apiClient("/api/workspace")
       .then((res) => res.json())
-      .then((data) => {
-        if (data?.workspace?.saathicode) {
-          setWorkspaceSaathiCode(data.workspace.saathicode);
-          setInputSaathiCode(data.workspace.saathicode);
-        }
-      })
       .catch((err) => console.error("Error fetching workspace details:", err));
   }, [user]);
 
@@ -103,7 +94,7 @@ export default function PricingPage() {
       : "No expiry — free forever";
   const expiryIsAlert = isTrial && !trialActive;
 
-  const handleUpgrade = async (saathiCode?: string) => {
+  const handleUpgrade = async () => {
     if (!user) {
       router.push("/login");
       return;
@@ -129,7 +120,7 @@ export default function PricingPage() {
           key: order.keyId,
           amount: order.amount,
           currency: order.currency,
-          name: "ANSH Forms",
+          name: "Forms",
           description: `Pro Plan — ${order.displayAmount}/month`,
           order_id: order.orderId,
           prefill: {
@@ -143,7 +134,6 @@ export default function PricingPage() {
                 method: "POST",
                 body: JSON.stringify({
                   ...response,
-                  saathicode: helpedBySaathi ? saathiCode : undefined,
                 }),
               });
               const verifyData = await verifyRes.json();
@@ -192,7 +182,7 @@ export default function PricingPage() {
   return (
     <div className="space-y-8 animate-fadeIn max-w-4xl mx-auto select-none">
       <div className="text-center space-y-2 select-none">
-        <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[9px] font-black tracking-widest uppercase inline-block">
+        <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[10.5px] font-black tracking-widest uppercase inline-block">
           Pricing
         </span>
         <h1 className="text-2xl md:text-3xl font-black text-slate-800 dark:text-zinc-100 tracking-tight leading-none pt-1">
@@ -228,7 +218,7 @@ export default function PricingPage() {
                 <span className="text-base font-black text-slate-800 dark:text-zinc-100 leading-none">
                   {planName}
                 </span>
-                <span className={`px-2 py-0.5 rounded-full text-[9px] font-black uppercase tracking-wider border ${planBadge.cls}`}>
+                <span className={`px-2 py-0.5 rounded-full text-[10.5px] font-black uppercase tracking-wider border ${planBadge.cls}`}>
                   {planBadge.text}
                 </span>
               </div>
@@ -319,7 +309,7 @@ export default function PricingPage() {
         </div>
 
         <div className="crm-card bg-card border-primary p-6 flex flex-col justify-between relative ring-2 ring-primary/10">
-          <span className="absolute top-4 right-4 bg-primary/10 border border-primary/20 text-primary px-2.5 py-0.5 rounded-full text-[8px] font-black tracking-widest uppercase">
+          <span className="absolute top-4 right-4 bg-primary/10 border border-primary/20 text-primary px-2.5 py-0.5 rounded-full text-[10px] font-black tracking-widest uppercase">
             Recommended
           </span>
           <div className="space-y-4">
@@ -386,7 +376,7 @@ export default function PricingPage() {
 
             {/* Plan Header */}
             <div className="space-y-1.5 pr-8">
-              <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[9px] font-black tracking-widest uppercase inline-block">
+              <span className="bg-primary/10 border border-primary/20 text-primary px-3 py-1 rounded-full text-[10.5px] font-black tracking-widest uppercase inline-block">
                 Confirm Subscription
               </span>
               <h3 className="text-xl font-black text-slate-800 dark:text-zinc-100">
@@ -448,65 +438,6 @@ export default function PricingPage() {
               </div>
             </div>
 
-            {/* Helped by ANSH Saathi Toggle Section */}
-            <div className="space-y-3.5 border-t border-border/40 pt-4">
-              <label className="flex items-center justify-between cursor-pointer select-none">
-                <div className="space-y-0.5">
-                  <span className="text-xs font-bold text-slate-800 dark:text-zinc-200 block">
-                    Helped by ANSH Saathi?
-                  </span>
-                  <span className="text-[10px] text-slate-400 dark:text-zinc-500 font-semibold block leading-tight">
-                    Toggle to attribute this subscription to an ANSH Saathi
-                  </span>
-                </div>
-                
-                {/* Switch toggle layout */}
-                <div className="relative">
-                  <input
-                    type="checkbox"
-                    checked={helpedBySaathi}
-                    onChange={(e) => {
-                      setHelpedBySaathi(e.target.checked);
-                      if (!e.target.checked) {
-                        // Keep input code synced with workspace code if turning off
-                        setInputSaathiCode(workspaceSaathiCode || "");
-                      }
-                    }}
-                    className="sr-only peer"
-                  />
-                  <div className="w-9 h-5 bg-slate-200 dark:bg-zinc-800 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary" />
-                </div>
-              </label>
-
-              {/* Toggle Content (Saathi Code input) */}
-              {helpedBySaathi && (
-                <div className="space-y-1.5 p-3.5 rounded-2xl bg-zinc-50 dark:bg-zinc-900/25 border border-zinc-150 dark:border-zinc-800/40 animate-fadeInDown">
-                  <label className="text-[9px] font-black text-slate-400 dark:text-zinc-500 uppercase tracking-widest block">
-                    Saathi Code
-                  </label>
-                  {workspaceSaathiCode ? (
-                    <div className="space-y-1.5">
-                      <div className="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-zinc-850/60 border border-slate-200 dark:border-zinc-800 text-xs font-bold text-slate-600 dark:text-zinc-300">
-                        {workspaceSaathiCode}
-                      </div>
-                      <p className="text-[9px] text-emerald-600 dark:text-emerald-500 font-semibold leading-tight flex items-center gap-1">
-                        ✓ Code pre-loaded from your workspace settings
-                      </p>
-                    </div>
-                  ) : (
-                    <input 
-                      type="text" 
-                      value={inputSaathiCode}
-                      onChange={(e) => setInputSaathiCode(e.target.value)}
-                      placeholder="e.g. SAATHI-00001"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-zinc-950 border border-slate-200 dark:border-zinc-850 focus:border-primary/50 text-xs font-bold text-slate-800 dark:text-zinc-150 outline-none transition-all placeholder:text-zinc-400 focus:bg-white"
-                      required
-                    />
-                  )}
-                </div>
-              )}
-            </div>
-
             {/* Confirm / Action Buttons */}
             <div className="flex gap-3 pt-2">
               <button
@@ -520,9 +451,8 @@ export default function PricingPage() {
                 type="button"
                 onClick={() => {
                   setShowConfirmModal(false);
-                  handleUpgrade(inputSaathiCode);
+                  handleUpgrade();
                 }}
-                disabled={helpedBySaathi && !inputSaathiCode.trim()}
                 className="flex-1 py-3 rounded-xl bg-primary text-primary-foreground font-black text-xs uppercase tracking-wider hover:opacity-90 active:scale-[0.98] duration-200 cursor-pointer flex items-center justify-center gap-1.5 shadow-lg shadow-primary/20 disabled:opacity-50 disabled:pointer-events-none"
               >
                 Proceed to Pay

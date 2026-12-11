@@ -67,16 +67,27 @@ export function TrustCompliance({
                 <span>Trust &amp; Compliance</span>
               </div>
 
-              <h2
-                id="trust-compliance-heading"
-                className={
-                  compact
-                    ? `text-2xl font-black leading-tight tracking-tight ${headingClass}`
-                    : `text-3xl font-black leading-tight tracking-tight ${headingClass} md:text-4xl`
-                }
-              >
-                Built from Bharat, Ready for the World
-              </h2>
+              <div className="space-y-2">
+                <h2
+                  id="trust-compliance-heading"
+                  className={
+                    compact
+                      ? `text-2xl font-black leading-tight tracking-tight ${headingClass}`
+                      : `text-3xl font-black leading-tight tracking-tight ${headingClass} md:text-4xl`
+                  }
+                >
+                  ANSH Apps
+                </h2>
+                <p
+                  className={
+                    compact
+                      ? `text-lg font-bold tracking-tight ${headingClass}`
+                      : `text-xl md:text-2xl font-bold tracking-tight ${headingClass}`
+                  }
+                >
+                  Built for every business. Ready for what&apos;s next.
+                </p>
+              </div>
 
               {showDescription && (
                 <p
@@ -142,7 +153,7 @@ export function TrustCompliance({
                   </div>
                   <div className="min-w-0 text-left">
                     <p className="text-[11px] font-black uppercase tracking-wider text-zinc-500">
-                      GSTIN Number
+                      GSTIN
                     </p>
                     <p className={`mt-1.5 break-all font-mono text-sm font-semibold tracking-wide ${strongTextClass} md:text-base`}>
                       {GSTIN_NUMBER}

@@ -81,7 +81,7 @@ export async function POST(req: Request, { params }: { params: Promise<{ id: str
           message: message.trim(),
           isAdmin: true,
           authorEmail: admin.email,
-          authorName: "ANSH Support",
+          authorName: "Forms Support",
         },
       }),
       db.supportTicket.update({
